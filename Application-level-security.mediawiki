@@ -1,0 +1,45 @@
+The security of the Corroborator toolkit is understood under the following criteria:
+
+# Privacy: access to the data stored on the system
+# Stability: reliability and resilience of hardware and software from malfunction and external attack
+# Integrity: assurance of data legitimacy as stored on the system and delivered to the user
+# Authenticity: assurance that only authorised users are accessing the system
+
+==Application protection==
+
+Access to Solr is restricted by access to the application being proxied through a Django application which enforces access control and provides query filtering. 
+
+==XSS==
+User input is escaped before before being rendered. The [http://handlebarsjs.com/ handlebars] templating library is being used, which by default escapes all output.
+==XSRF==
+Anti-XSRF cookies are passed through the Django engine. These cookies are enforced as secure. 
+
+==SQL injection==
+
+Django's queryset functionality automatically escapes dangerous characters in SQL queries.
+
+==Clickjacking==
+Corroborator enforces use of the X-Frame-Options header to avoid clickjacking. While this option is not obeyed by all browser, it is enabled site-wide. 
+
+==Session security==
+Session cookies are enforced as secure cookies. 
+
+==Cookie security==
+
+No non-secure cookies are issued by Corroborator.
+
+==Software versions==
+
+==Brute force prevention==
+
+The [https://pypi.python.org/pypi/django-axes/ django-axes] module is used to enforce limits on login attempts and prevent brute force attacks.
+
+==User Permissions==
+Users have access based on roles, only to content available to that role as specified by the client.
+
+==File validation==
+
+Files uploaded to the upload server are virus scanned before being pulled onto the application server for processing.
+
+= User level =
+
