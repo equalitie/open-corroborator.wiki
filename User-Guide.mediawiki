@@ -1,7 +1,7 @@
 =Overview=
 Corroborator is intended to help journalists, researchers and civil society activists cope with modern large scale data. It is designed to help analysts create verifiable chronologies of events (Incidents) based on information submitted from a multitude of sources (Bulletins) often involving one or many people (Actors). The analyst assigns confidence/reliability scores for submitted Bulletins whether a news report from the Internet or a video from a reporter. Corroborator will cluster these scores and present an overall confidence marker helping the analyst determine the validity of an Incident. 
 
-[[Image:https://github.com/equalitie/open-corroborator/blob/master/wiki/images/776px-Corroborator_schema_simple.png]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki/images/776px-Corroborator_schema_simple.png]]
 
 
 ==Actors==
@@ -103,7 +103,7 @@ Information about an Incident are:
 *Reason for update: a comment about the add/edit operation. This field is required
 
 ==Location==
-[[File:View_location.png|thumb|right|upright=1.2|Example of a Location]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki/images/View_location.png|thumb|right|upright=1.2|Example of a Location]]
 Every Incident, Bulletin or Actor can be associated to a particular location. Locations are broken down into a hierarchal geographic categories including:
 *Governates
 *Districts
