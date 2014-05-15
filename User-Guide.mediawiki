@@ -1,0 +1,695 @@
+=Overview=
+Corroborator is intended to help journalists, researchers and civil society activists cope with modern large scale data. It is designed to help analysts create verifiable chronologies of events (Incidents) based on information submitted from a multitude of sources (Bulletins) often involving one or many people (Actors). The analyst assigns confidence/reliability scores for submitted Bulletins whether a news report from the Internet or a video from a reporter. Corroborator will cluster these scores and present an overall confidence marker helping the analyst determine the validity of an Incident. 
+
+[[File:Corroborator_schema_simple.png|thumb|center|upright=2]]
+
+
+==Actors==
+Actors capture individuals or groups who play some part in the events under scrutiny, and can be associated with an Incident or Bulletin through Role assignment. In addition, Actors can be clustered into groups as family members, elements of a structured institution - such as military or governmental bodies - or stakeholders.
+
+An actor's profile contains the following information:
+
+*Name: The first and last name of the actor. This field is required and bilingual
+*Description: a short profile of the Actor
+*Nickname: Any other name the actor is known for. This field is bilingual
+*Condition
+*Assigned to: a user in the system
+*Sex
+*Child or Adult
+*Civilian or non-civilian
+*Date of birth
+*Place of birth
+*Current [[Corroborator_Guide#Location|Location]]: see [[Corroborator_Guide#Add_Location|Add Location]]
+*Occupation: This field is bilingual
+*Position (rank): This field is bilingual
+*Ethnicity: This field is bilingual
+*Nationality: This field is bilingual
+*Religion: This field is bilingual
+*Spoken dialect: This field is bilingual
+*Related Actors: [[Corroborator_Guide#Actors|Actors]] who are connected to the Actor. Only existing Actors can be  added. If there is a Actor who is related to the Actor but he does not exist yet, it should be [[Corroborator_Guide#Add_an_Actor|added]] and then it can be related it to the Actor. The relation of the related actor must be  specified. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related  Incidents/Bulletins/Actors]]
+*Actor Image: add an image for the Actor. You can search for an image from the [[Corroborator_Guide#Media|Media]], or upload a new one.
+*[[Corroborator_Guide#Status|Status]]
+*Comment: a comment about the add/edit operation. This field is required
+
+===Role===
+A role is used to associate an Actor to an Incident or a Bulletin. Current roles with which an Actor is associated to an Incident or a Bulletin include: 
+
+*Victim
+*Witness
+*Perpetrator
+*Appeared
+*Other
+
+===Relationship===
+A relationship is used to relate an Actor to other Actors. Current relationships with which an Actor is related to other Actors are:
+
+*Parent
+*Sibling
+*Family member
+*Superior officer
+*Subordinate officer
+
+==Bulletins==
+A Bulletin is a piece of information or evidence relating to a specific piece of evidence (Media). Media could be one or multiple audio, video, graphic or text documents. A Bulletin can also denominate an event/s and location/s relevant to its primary content. A Bulletin can be associated with one or several Incidents. A Bulletin can also be associated (clustered) to another bulletin. 
+
+Bulletins are designed to contain all information and analysis  The Bulletin allows the users to add specific information such as locations, crimes, source details, chronological events, Roles of associated Actors and additional allows tracking of modification to Bulletins via the reversion system which snapshots entities.
+
+Each Bulletin contains the following details:
+
+*Title: the title of the Bulletin. This field is required and bilingual
+*Assigned to: a user in the system
+*Score: reliability estimate of the Bulletin
+*[[Corroborator_Guide#Source|Source]]
+*[[Corroborator_Guide#Related_Media|Related Media]]: link [[Corroborator_Guide#Media|Media]] to the Bulletin. You can search the [[Corroborator_Guide#Media|Media]] database for existing media or upload new [[Corroborator_Guide#Media|Media]]
+*Description: comprehensive description of the Bulletin. This field is bilingual
+*Related Actors: [[Corroborator_Guide#Actors|Actors]] who are connected to the Bulletin. Only existing actors can be added. If there is a Actor   that is related to the Bulletin but it does not exist yet, it  should  be [[Corroborator_Guide#Add_new_Actor|added]] and then it can be related  it to the Bulletin The [[Corroborator_Guide#Role|Role]] of the actor in the Bulletin must be specified. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Related Bulletins: other [[Corroborator_Guide#Bulletins|Bulletins]] which are connected to the Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but it does not exist yet, it should be [[Corroborator_Guide#Add_new_Bulletin|added]] and then it can be related it to the Bulletin. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Comment: A comment by the user about the bulletin or any related Media/Actors/Bulletins
+*[[Corroborator_Guide#Events|Event]]: See [[Corroborator_Guide#Add_Time_Event|Add Time Event]]
+*[[Corroborator_Guide#Location|Location]]: Location information of the incident. See [[Corroborator_Guide#Add_Location|Add Location]]
+*Labels: see [[Corroborator_Guide#Tags|Tags]]
+[[File:Media_upload.png|thumb|right|upright=1.3|Upload new Media]]
+*[[Corroborator_Guide#Status|Status]]
+*Comment: a comment about the add/edit operation. This field is required
+
+
+
+===Source===
+Describes the source of a Bulletin. In every instance a Bulletin's source is rated for its reliability, creating a global average. A Source can be selected from the drop-down or a new entry manually entered in the field.
+
+===Media===
+
+Media refers to uploaded and associated files of news reports, documents, images or video. A media file can be uploaded and associated through an individual Actor or Bulletin. Media files can also be batch uploaded to the database following instructions in the '''ETL > File uploads''' section of this guide. Audio/Video files can be played back through the interface. Images, text and PDF documents can be pre-viewed in the browser, provided you have a PDF viewer installed. Office documents can be downloaded and viewed on the computer, provided the relevant software to open the documents is present.
+
+<div style="clear:{{{1|both}}};"></div>
+
+==Incidents==
+An incident is a short story related to a particular event. An Incident is created from (but does not inherit the properties of) one or many Bulletins and has one or many Actors associated with it. Corroborator user interface is designed to help the data analyst efficiently traverse a large number of Bulletins and Actors, associating them with an Incident. Confidence scores assigned to associated Bulletins provides a weighted argument on the reliability, trustworthiness of a particular Incident.
+
+Information about an Incident are:
+
+*Title: the title of the Incident. This field is required and bilingual
+*Assigned to: a user in the system
+*Reliability Score: an estimate of the Incident's reliability
+*Crime: the offense(s) which the Incident is about. See [[Corroborator_Guide#Tags|Tags]]
+*Description: comprehensive description of the Incident. This field is bilingual
+*Related Actors: [[Corroborator_Guide#Actors|Actors]] who are connected to  the Incident. Only existing Actors can be added. If there is a Actor  that is related to the Incident but it does not exist yet, it should be [[Corroborator_Guide#Add_new_Actor|added]] and then it can be related it  to the Incident. The [[Corroborator_Guide#Role|Role]] of the Actor in the Incident must be specified. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Related Bulletins: other [[Corroborator_Guide#Bulletins|Bulletins]] which are connected to the Incident. Only existing Bulletins can be added.  If there is a Bulletin that is related to the Incident but it does not exist yet, it should be [[Corroborator_Guide#Add_new_Bulletin|added]] and  then it can be related it to the Incident. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Related Incidents: other [[Corroborator_Guide#Incidents|Incidents]] which are connected to the Incident. Only existing Incidents can be added.  If there is a Incident that is related to the Incident but it does not exist yet, it should be [[Corroborator_Guide#Add_new_Incident|added]] and then it can be related it to the  Incident. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Labels: see [[Corroborator_Guide#Tags|Tags]]
+*[[Corroborator_Guide#Events|Event]]: See [[Corroborator_Guide#Add_Time_Event|Add Time Event]]
+*[[Corroborator_Guide#Location|Location]]: Location information of the incident. See [[Corroborator_Guide#Add_Location|Add Location]]
+*[[Corroborator_Guide#Status|Status]]
+*Reason for update: a comment about the add/edit operation. This field is required
+
+==Location==
+[[File:View_location.png|thumb|right|upright=1.2|Example of a Location]]
+Every Incident, Bulletin or Actor can be associated to a particular location. Locations are broken down into a hierarchal geographic categories including:
+*Governates
+*Districts
+*Sub-districts
+
+When selecting a Location, the user either chooses from the drop-down menu or begins to type the location in the relevant field. Location data can be edited or added to through the '''Administration''' interface, where the relevant latitude/longitude can also be specified. The eventual selection is displayed on a map.
+
+<div style="clear:{{{1|both}}};"></div>
+
+==Events==
+Detail a particular action that has occurred as part of a Bulletin or an Incident. Each event requires a timespan and a reliability score. The latter is determined by the data analyst. An average of combined reliability scores of events in a given entity are used to determine the overall reliability score of an Incident or Bulletin.
+
+[[File:Events.png|thumb|center|upright=1.3|Example of an Event]]
+<div style="clear:{{{1|both}}};"></div>
+
+==Status== 
+[[File:Status.png|right|thumb|upright=1.2|Example of a Status]]
+
+Each record of the three main entities in Corroborator is assigned a status. Status can be assigned automatically - on data import - or manualy by a data analyst. Every record that has been manually created or edited, must be assigned a status. Each Incident records and displays a history of assigned Status in the Revisions section. Possible statuses and their explanations include:
+
+* Finalized: status given for complete and reviewed content
+* Reviewed: The status when an authorized user reviews the content
+* Updated: The status when the content is edited/updated
+* Human Created: The status when a user adds the content
+* Machine Created: Resulted from Batch import or ETL process
+
+<div style="clear:{{{1|both}}};"></div>
+
+==Corroboration==
+
+=Navigation=
+The system is composed of four sections as presented in the user interfaces: Corroborator User Interface (CUI); Administration; Monitoring and Reporting. CUI features the primary interface for manual data entry and retrieval, including search and filtering, and is accessible to all users. The Monitoring section allows the administrator to view and create data import tasks. The Administration section is an interface to the system's back-end features, including the creation of entity data and user management. Reporting is a collation of statistics and data visualizations.
+
+==Corroborator User Interface==
+
+Within each tab entity specific search results are displayed along with a faceted filtering panel. Entities can be viewed, edited and interrelated. The search system allows users to locate clusters of entities based on certain search criteria as well as save searches for later perusal. 
+
+=== Incident ===
+[[File:Bulletin_main_-screenshot_showing_incident_tab_with_results-.png|thumb|right|upright=1.5|alt=Incident Main tab with results|Incident Tab Results]]
+
+The Incident tab displays all Incident results for the current search criteria. When the user first logs in the Incident tab will show the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Incidents currently assigned to the given user.
+
+Through this tab the user can further filter the results to hone in on specific groups of entities, view existing Incidents, create new Incidents or edit existing Incidents. 
+
+Incident results are shown in their truncated format displaying their main information, currently, title description, number of related entities, date, locations, status and confidence score.
+
+By default only the top 1000 matching Incidents are returned. All searches are conducted across the entire datastore but for efficiency the results are truncated. 
+
+Returned Incident search results can be sorted, ascending/descending, in terms of Title, Date, Confidence Score, Location and Status.
+
+====Add new Incident====
+
+A new Incident can be added by clicking on 'New Incident' Button and fill the form with the information in hand. Some fields are required, such as the 'Title' and the 'Reason for Update'. Some fields are bilingual, such as 'Title' and 'Description'. When adding the Incident for the first time, the [[Corroborator_Guide#Status|Status]] will be automatically 'Human Created'. The 'Save' Button will add the Incident to the database.
+
+====View Incident====
+
+The full details for a given incident can be viewed in two forms, panel and expanded view. To view an Incident simply click on the desired incident and it will be automatically opened in a dual panel view on the right hand side of the screen. While an Incident is opened in panel view it is also possible to scroll, sort and select other Incidents from the results display. As shown below, the Incident's details are present in a vertical column format when in panel view.
+
+By clicking on the 'Expand' button the Incident view will expand to fit the entire screen allowing to see all details in a horizontal layout. Showing different sections of the Incident side by side.
+
+{|style="margin: 0 auto;"
+|[[File:Bulletin_main_-screenshot_panel_view-_.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Panel View]]
+|[[File:Screen_shot_Expanded_View.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Expanded View]]
+|}
+
+====Edit Incident====
+
+The process for editing a given Incident extends from viewing an Incident. First select an Incident to view from the returned results set. On either the view panel or the expanded view select 'Edit'. The view mode will change to the edit mode and it will be possible to update or enter details for the given Incident.
+
+When editing or changing an Incident a version comment is always required. If a user attempts to save an update to an Incident without having entered a comment the view will automatically scroll to the comment section and warn the user.
+
+It is also possible to edit a comment in expanded mode, as with the view expanded mode, the Incident will expand to fit the screen displaying the entities in a horizontal layout all.
+
+{|style="margin: 0 auto;"
+|[[File:Screen sot Expanded View.png|thumb|upright=1.5|alt=Panel Edit with Results|Panel Edit]]
+|[[File:Screenshot panel edit .png|thumb|upright=1.5|alt=Incident Expand edit with results|Expanded Edit]]
+|}
+
+=== Bulletin ===
+
+[[File:Bulletin main page.png|thumb|right|upright=1.7|alt=Bulletin Main tab with results|Bulletin Tab Results]]
+As with the Incident tab the Bulletin tab displays all Bulletin results for the current search criteria. When the user first logs in the Bulletin tab will show the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Bulletins currently assigned to the given user.
+
+Bulletins are intended to represent and capture the unique properties of a piece of media or evidential data within the Corroborator system. Multiple Bulletins can be collected together within a single Incident, Bulletins can be interrelated with other Bulletins and Bulletins may be comprised of several Actor Roles.
+
+The Bulletin equally supports two forms of view, panel and expanded. These behave in the same way as the Incident views.
+<div style="clear:{{{1|both}}};"></div>
+
+====Add new Bulletin====
+
+A new Bulletin can be added by clicking on 'New Bulletin' Button and fill the form with the information about the bulletin. Some fields are required, such as the 'Title' and the 'Comment'. Some fields are bilingual, such as 'Title' and 'Description'. When adding the Bulletin for the first time, the [[Corroborator_Guide#Status|Status]] will be automatically 'Human Created'. The 'Save' Button will add the Bulletin to the database.
+
+==== View Bulletin ====
+
+The Bulletin view panel is as shown below and matches closely that of the Incident view.
+
+Again the Bulletin expanded view is similar to the Incident view, the key difference between Bulletins and Incidents is the ability to associated piece of media data with a given Bulletin. This is discussed further in the section [media related]
+
+{|style="margin: 0 auto;"
+|[[File:Bulletin_View_Panel.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Bulletin View Panel]]
+|[[File:Bulletin_Expanded_View.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Bulletin Expanded View]]
+|}
+
+==== Edit Bulletin ====
+
+In the same as with Incidents, the edit mode for Bulletins is entered by clicking the 'Edit' button on either the panel or expanded view for a given Bulletin.
+
+In the edit view for a given Bulletin it is possible to associated, view and play associated media entities as well as to upload them.
+
+{|style="margin: 0 auto;"
+|[[File:Bulletin Panel Edit.png|thumb|upright=1.5|alt=Bulletin Panel with results|Bulletin Panel Edit]]
+|[[File:Bulletin Expand Edit.png|thumb|upright=1.5|alt=Bulletin Expanded with results|Bulletin Expand Edit]]
+|}
+
+=== Actor ===
+
+[[File:Actor main page.png|thumb|upright=1.5|right|alt=Actor Main tab with results|Actor Tab Results]]
+The Actor entity is designed to represent an individual or institution within the Corroborator dataset. Actors contain details about the Individual or Institution as well relationships to other entities, such as Bulletin and Incidents, as well as relations to other Actors. In the case of Bulletins and Incidents, Actors are related by the role they played, for example victim, perpetrator or detainee, as appropriate. 
+
+When related to other Actors the relationship is of types similar to familial, military or institutional. For example, a group of Actors may be related to each other as members of the same family and then related to a Bulletin or set of Bulletin in the role of victims.
+
+As with Incident and Bulletin entities, the Actor tab provides the ability to further filter Actors through facets, view actors in both panel and expanded mode, create new Actors or edit existing Actors.
+
+====Add new Actor====
+
+A new Actor can be added by clicking on 'New Actor' Button and fill the form with the Actor's details. Some fields are required, such as the 'Title' and the 'Comment'. Some fields are bilingual, such as 'Title' and 'Description'. When adding the Actor for the first time, the [[Corroborator_Guide#Status|Status]] will be automatically 'Human Created'. The 'Save' Button will add the Actor to the database.
+
+==== View Actor ====
+
+Actor view is accessed in the same manner as for Bulletin and Incident by selecting an Actor from the results list on the Actor tab. This automatically opens in the panel view mode as shown below:
+
+This can be switched to the expanded view mode by selecting the 'Expand' button.
+
+{|style="margin: 0 auto;"
+|[[File:Actor Panel View.png|thumb|upright=1.5|alt=Actor Panel View tab with results|Actor Panel View]]
+|[[File:Actor Expanded View.png|thumb|upright=1.5|alt=Actor Expanded tab with results|Actor Expanded view]]
+|}
+
+==== Edit Actor ====
+
+Within the Actor view, as is the case for the Incident and Bulletin entities, it is possible to switch to the Edit mode for a given Actor by clicking the 'Edit' button.
+
+This mode can also be changed to expanded view by clicking the 'Expand' button. Within the edit mode the user is able to edit all attributes for a given Actor, as well as either uploading or associated a piece of media with the Actor which will represent the Actor's Avatar image. This sit he thumbnail image that will appear for the Actor in both the view and Actor results sections.
+
+
+{|style="margin: 0 auto;"
+|[[File:Actor Panel Edit.png|thumb|upright=1.5|alt=Actor Main tab with results|Actor Panel Edit]]
+|[[File:Actor Expanded Edit.png|thumb|upright=1.5|alt=Actor Expanded Edit tab with results|Actor Expanded Edit]]
+|}
+
+=== Location ===
+
+==== Add Location ====
+
+New locations can be added to an entity using the 'Locations' auto-suggest menu, as shown below:
+
+Select locations will automatically be added to the associated map for a given field.
+
+Multiple locations may be added for Bulletin and Incident entities, while for Actor location fields only one location may be added for the 'Current Location' and 'Place of birth' fields, respectively.
+
+To remove a location simply click the 'X' symbol for the location to be removed while in edit mode for the given entity, the changes will be effected once the entitled has been saved.
+
+{|style="margin: 0 auto;"
+|[[File:Locations Auto-suggest.png|thumb|upright=1.5|alt=Location Audio Suggest with results|Location Auto-suggest]]
+|[[File:Locations Map Marker.png|thumb|upright=1.5|alt=Location Map Marker |Location Map Marker]]
+|}
+
+=== Tags ===
+
+==== Add Crimes, Sources, Labels ====
+
+[[File:crimes auto-suggest.png|thumb|right|upright=1.5|alt=Crimes Auto-suggest |Auto-suggest]]
+For Incident and Bulletin entities it is possible to tag an instance of the given entity with specific crime, source and label information. This information can be used as part of the faceted filtering discussed in section [facet-filter]. Each of these labels can be selected from the associated auto-suggest boxes for a given field:
+
+To remove an associated tag simply click the 'X' on the tag to be removed. Changes will be effected once the entity is saved.
+<div style="clear:{{{1|both}}};"></div>
+
+=== Events ===
+
+==== Add Time Event ====
+
+To add a specific chronological event for either an Incident or Bulletin entity the 'Add Event' section is available in edit mode for both of these entities.
+
+[[File:add event template.png|thumb|center|upright=1.5|alt=Add Event |Add Event]]
+
+An event consists of a description, a comment, a confidence score and two date-time fields. The date time fields capture the window of time with in which a given event took places.
+
+[[File:Filled in Event.png|thumb|center|upright=1.5|alt=Filled In Event |Filled In Event]]
+
+Once the event details have been filled in it can be added to the currently edited Bulletin or Incident by clicking the 'Save Event' button.
+
+[[File:saved event.png|thumb|center|upright=1.5|alt=saved event |Saved Event]]
+
+Event's can be removed or edit by hovering over the event to be changed and clicking either the edit(replace with symbol) or delete(replace with symbol) buttons.
+
+[[File:hover over event.png|thumb|center|upright=1.5|alt=Hover Over Event |Hover Over Event]]
+
+All changes to events will be effected once 'Save' is clicked for the main Bulletin or Incident being edited.
+
+=== Revision Comments ===
+==== Add Revision Comment ====
+
+[[File:common template.png|thumb|right|upright=1.5|alt=common template |Common Template]]
+Each edit to an Incident, Bulletin or Actor requires the user to enter a comment. This comment is used to annotate the new revision of a given entity. The comment consists of two parts: a status and the comment.
+
+The user will be prevented from saving a given entity until the comment and status have been set.
+<div style="clear:{{{1|both}}};"></div>
+
+=== Associated related Entities ===
+
+==== Related Incidents/Bulletins/Actors ====
+
+Incidents, Bulletins and Actors can be related to other system entities via their respective edit panels.
+
+In the case of Incidents and Bulletins they can be related to themselves, to each other and to Actors via roles. Actor Roles represent the role, such as victim, perpetrator, detainee, that an Actor plays in a given Incident or Bulletin.
+
+For Actors, it is possible to capture relationships with other actors through a similar mechanism - showing familial relationships, institutional relationships, military relationships - thus building a network of interrelated Actor entities.
+
+
+{|style="margin: 0 auto;"
+|[[File:entity example panel.png|thumb|upright=1.5|alt=Crimes related entity |Related Entity]]
+|[[File:bulletin  incident actor  related.png|thumb|upright=1.5|alt=bulletin/incident - actor  related search  with role drop-down |Related Items]]
+|[[File:actor relationship.png|thumb|upright=1.5|alt=actor relationship |Actor Relationship]]
+|}
+
+==== Related Media ====
+
+For Incidents and Bulletin entities it is possible to relate Media - images, videos, documents - to a given entity instance. The media can be filtered based on search criteria, selected and added to a Bulletin or Incident whilst in edit mode.
+
+[[File:related media search.png|thumb|center|upright=1.5|alt=related media |Related Media]]
+
+For Actor entities, media can also be related but this media is used to represent the Actor's avatar. In this circumstance the media would be an image related to the Actor in question, a profile photograph or some other visual descriptor for the Actor.
+
+{|style="margin: 0 auto;"
+|[[File:Related media on edit panel.png|thumb|upright=1.5|alt=related media |Related Actor Search]]
+|[[File:actor avatar.png|thumb|upright=1.5|alt=actor avatar |Actor Avatar]]
+|}
+
+As well as relating media from already stored media, new media may be uploaded while in edit mode for Incidents, Bulletins or Actors. In this case media is selected from the user's local storage.
+
+[[File:upload dialog.png|thumb|center|upright=1.5|alt=upload dialog |Upload Dialog]]
+
+In this case, the user sets the File Label, File Type and selects the piece of media to be uploaded. Once 'Upload Media' is clicked the piece of media is automatically uploaded to the remote server and additional it is related to the currently edited entity.
+
+[[File:related media on edit panel.png|thumb|center|alt=related media |Related Media Edit]]
+
+The media will also be available for search and relation to other entities.
+
+<div style="clear:{{{1|both}}};"></div>
+
+= Search & Filters=
+
+The corroborator search system incorporates two types of search transparently: simple keyword search and complex boolean search.
+
+== Keyword search ==
+
+By entering search terms into the corroborator search box users can quickly search through all entities to return those that most closely match their search. The default behavior of the search is precise matching this can be adjusted in a number of ways:
+
+===Wildcard search===
+By perpending or appending a '*' to a search the user can match characters before, after or both before and after a given word or phrase. For example:
+
+ *the*
+
+would match words like:
+
+ other
+ there
+
+This changes the behavior from exact to more broad. 
+
+{|style="margin: 0 auto;"
+|[[File:broad search and results.png|thumb|upright=1.5|alt=Broad Search Results |Broad Search Results]]
+|[[File:broad specific search results.png|thumb|upright=1.5|alt=Specific Search Results |Specific Search Results]]
+|}
+
+===Fuzzy search===
+By using the symbol '~' the system attempts to match the term(s) against all terms with in a certain geometric distance. So for example a search for the following:
+
+"inciden~", "incidnt~" or "incide~" 
+
+will return results for the similar terms such as
+"incident" or "incidents"
+
+For terms that may be more than a certain distance from a word the symbol '*' can be appended after the individual words of a search term.
+
+{|style="margin: 0 auto;"
+|[[File:fuzzy search results.png|thumb|upright=1.5|alt=Fuzzy Search Results |Fuzzy Search Results]]
+|[[File:keyword search.png|thumb|upright=1.5|alt=Keyword Search Results |Keyword Search Results]]
+|}
+
+== Advanced Boolean search ==
+
+[[File:boolean search.png|thumb|right|upright=1.5|alt=boolean search |Boolean Search]]
+
+Users can further narrow their search results by employing 'Boolean Search' this advanced search option allows users to directly enter boolean statements which allow more exact and precise matching, while still accounting for spelling variations or mistakes.
+
+Searches can be grouped based on AND OR boolean functions as follows:
+
+( (x) && (y) )
+
+( ( (x) && (y) ) || (z) )
+
+The rules of algebraic parentheses are respected.
+
+Search is conducted on all fields for each entity. The search works by collecting all fields into a single searchable text field. Exact searching can be performed via the filters.
+
+<div style="clear:{{{1|both}}};"></div>
+
+== Saved Search ==
+
+To allow users to retain narrowed searches across multiple login sessions Corroborator provides a saved search interface.
+
+[[File:search drop-down menu.png|thumb|center|upright=1.5|alt=search drop-down menu |Search Drop-down Menu]]
+
+The Saved search option will automatically save the current search and facets applied. The user can give the saved search a descriptive title to allow differentiation between different working searches.
+
+[[File:saved search dialog.png|thumb|center|upright=1.5|alt=search saved search dialog |Saved Search Dialog]]
+
+By selecting the "Share search with other users" option the saved search can be made globally available to all other Corroborator users.
+
+== Filters ==
+Each Incident, Bulletin and Actor results tab contains a faceted filtering panel allowing the user to further refine and hone their search.
+
+[[File:faceted filter panel.png|thumb|center|alt=faceted filter panel |Faceted Filter Panel]]
+
+A facet can be applied by clicking on each individually.
+
+[[File:detail facet.png|thumb|center|alt=detail facet |Detail Showing Facet]]
+
+Once a facet is a applied it is shown as active at the top of the filter panel.
+
+[[File:active facet.png|thumb|center|alt=active facet |Detail Showing Active Facet]]
+
+To remove a facet the user can simply click the 'X' next to a given facet and it will be removed from the search criteria. Facets are applied as an ORing which means that results will be returned that match either or any of the facets applied.
+
+=== Incident filters ===
+
+The Incident faceted filter panel allows the users to further narrow their search results specifically in respect of the returned Actor entities. This can be seen as a directed search with the main Incident search results. 
+
+[[File:Incident facet panel.png|thumb|center|alt=Incident facet panel |Incident Facet Panel]]
+
+*Selection filters: Crime, Assigned to, Status, Labels, Locations
+*Range filters: Date, Reliability score (searches inside events?)
+          'confidence_score',
+          'incident_times',
+          'incident_labels', 
+          'incident_assigned',
+          'incident_crimes',
+          'incident_created',
+          'incident_searchable_locations_exact',
+          'most_recent_status',
+
+=== Bulletin filters ===
+
+The Bulletin faceted filter panel allows the users to further narrow their search results specifically in respect of the returned Actor entities. This can be seen as a directed search with the main Bulletin search results. 
+
+*Selection filters: Crime, Assigned to, Status, Labels, Locations, Sources
+*Range filters: Date, Reliability score (searches inside events?)
+          'bulletin_labels',
+          'bulletin_assigned_user',
+          'bulletin_sources',
+          'bulletin_created',
+          'bulletin_searchable_locations',
+          'most_recent_status_bulletin',
+
+=== Actor filters ===
+
+The Actor faceted filter panel allows the users to further narrow their search results specifically in respect of the returned Actor entities. This can be seen as a directed search with the main Actor search results. 
+
+[[File:Actor-filtering.png|thumb|center|alt=Actor filter panel|Actor filter panel]]
+
+*Selection filters: Child/Adult, Sex, Civilian/Non, Ethnicity, Nationality
+*Range filters: Age, DOB
+          'age_en',
+          'age_ar',
+          'sex_en',
+          'sex_ar',
+          'civilian_en',
+          'civilian_ar',
+          'nationality_en',
+          'nationality_ar',
+          'occupation_en',
+          'occupation_ar',
+          'position_en',
+          'position_ar',
+          'ethnicity_en',
+          'ethnicity_ar',
+          'spoken_dialect_en',
+          'spoken_dialect_ar',
+          'actor_searchable_current',
+          'actor_searchable_pob'
+
+=== User Home Facet ===
+
+For each user upon login a user:<username> facet is applied. This automatically loads that user's assigned Incidents, Bulletins and Actors to their respective tabs. This is intended to allow users immediate access to their current assigned work. 
+
+[[File:user facet applied.png|thumb|center|alt=User Facet Applied|User Facet Applied]]
+
+
+To view all entities the facet can be removed by clicking the 'X' for the user facet.
+
+[[File:detail of user facet.png|thumb|center|alt=Detail of User Facet|Detail of User Facet]]
+
+= Administration =
+
+The Admin UI is available for Administrator users by clicking the 'Administration' link in the top left hand corner of the Corroborator interface:
+
+<screen shot showing detail of admin button>
+[[File:detail of admin button.png|thumb|center|alt=admin button|Admin Button]]
+
+The admin Ui allows administrators add/remove/update users and other system entities such as locations, sources and crimes as well as to view versions of saved entities and to retrieve or restore deleted entities.
+
+<screenshot showing admin home>
+[[File:admin home.png|thumb|center|alt=admin home|Admin Home]]
+
+==Managing entities==
+
+=== Add new location ===
+
+To add a new location to the current system select the 'Location' link on the left handside of the admin UI.
+
+<screenshot showing admin ui with location highlighted>
+[[File:locations highlighted.png|thumb|center|alt=locations highlighted|Admin Location Highlighted]]
+
+From the Location screen it is possible to see all currently setup locations for a given Corroborator interface. To add a new location, simply click the "Add location button'.
+
+<screenshot showing admin location page>
+[[File:Admin Location Page.png|thumb|center|alt=Admin Location Page|Admin Location Page]]
+
+The Location edit screen will appear and the user can enter the prescient details for the new location. Note: Name, Latitude and Longitude are required for new locations. To save new location or to continue adding new locations click either the 'Save Location' or 'Save and add new' button as appropriate.
+
+<screenshot showing admin location edit page>
+[[File:admin location.png|thumb|center|alt=admin location|Admin Location]]
+
+=== Add new label/source/crime ===
+
+The process for adding labels, sources and crimes is the same as for adding a new location, however, the details and required fields differ. Begin by selecting the appropriate entity from the admin home page.
+
+<screenshot showing admin ui with label highlighted>
+[[File:admin ui label.png|thumb|center|alt=admin ui label highlighted|Admin UI]]
+
+Add a new entity by clicking the add entity button.
+
+<screenshot showing admin label page>
+[[File:admin label.png|thumb|center|alt=admin label|Admin Label Page]]
+
+Fill in the entity details as required then click save or add another as appropriate.
+
+<screenshot showing admin label edit page>
+[[File:admin label edit.png|thumb|center|alt=admin label edit|Admin Label Edit Page]]
+
+New entities will be available in the Corroborator interface immediately(warning: this is not currently true but will be fixed)
+
+=== View Incident/Bulletin/Actor Revision History ===
+
+All entities edited within the Corroborator system are tracked by version. All versions are available to review and a given entity can be reverted to a previous revision through the admin interface.
+
+To access the history for an entity select the entity from the admin panel, and on the list page present click the link for the entity in question.
+
+<screenshot showing entity list page, with entity to be viewed highlighted.>
+
+[[File:entity list page.png|thumb|center|alt=entity list page|Entity List Page]]
+
+
+From the entities view page, click the 'History' button.
+
+<screenshot showing admin history button >
+
+[[File:history button.png|thumb|center|alt=history button|History Button]]
+
+<screenshot showing admin entity history >
+
+[[File:entity history.png|thumb|center|alt=entity history|Entity History]]
+
+
+To revert to a previous version of an entity click
+
+=== Retrieve deleted Incident/Bulletin/Actor ===
+
+Entities deleted within the Corroborator system can be recovered by Admin users via that entities list page view in the admin panel.
+
+<screenshot showing admin deleted entity button detail>
+
+[[File:deleted entity button.png|thumb|center|alt=deleted entity button|Deleted Entity Button]]
+
+From the entities view page simply click 'recover deleted entities'. A list of previously deleted entities will be displayed allowing the user to recover the desired entity.
+
+<screenshot showing admin deleted entity list>
+
+[[File:deleted entity list.png|thumb|center|alt=deleted entity list|Deleted Entity List]]
+
+<screenshot showing admin retrieval of deleted entity >
+
+[[File:admin retrieval.png|thumb|center|alt=admin retrieval|Admin Retrieval]]
+
+==User Management==
+
+
+=Reporting=
+
+...
+
+Reporting graphically displays incidents, bulletins, actors and users according to parameters in a drop-down menu.  
+
+<screenshot showing the reporting tab selected>
+
+[[File:reporting tab.png|thumb|center|alt=reporting tab selected|Reporting Tab Selected]]
+
+Reporting Incidents
+
+Incidents can be viewed by Status, Labels, Crimes, Locations, Incidents over time, and Confidence Score.
+
+<screenshot showing incident drop-down menu>
+[[File:incident drop-down.png|thumb|center|alt=incident drop-down|Incident Drop-Down]]
+
+When a item is selected a graph will appear in the main window.  
+
+<screenshot showing crimes selected>
+[[File:crimes selected.png|thumb|center|alt=incident crimes selected|Crimes Selected]]
+
+
+<screenshot showing confidence score>
+[[File:confidence score.png|thumb|center|alt=Confidence Score|Confidence Score]]
+
+Reporting Bulletins
+
+Bulletins can be viewed by Status, Labels, Type, Sources, Bulletins over time, Confidence Score, and Number of Sources.
+
+<screenshot showing Bulletin drop-down menu>
+[[File:Bulletin drop-down menu.png|thumb|center|alt=Bulletin drop-down menu|Bulletin Drop-down Menu]]
+<screenshot showing bulletins over time>
+[[File:bulletins over time.png|thumb|center|alt=bulletins over time|Bulletins Over Time]]
+<screenshot showing labels>
+[[File:showing labels.png|thumb|center|alt=showing labels|Showing Labels]]
+
+
+Reporting Actors
+
+Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, Status, and Actors over Time
+
+<screenshot showing Actor drop-down menu>
+[[File:Actor drop-down menu.png|thumb|center|alt=Actor drop-down menu|Actor Drop-down Menu]]
+
+<screenshot showing actor role>
+[[File:actor role.png|thumb|center|alt=actor role|Actor Role]]
+<screenshot showing actor location>
+[[File:actor location.png|thumb|center|alt=actor location|Actor Location]]
+
+Reporting Users
+
+Users can be viewed by Total Login Time Per User, User Login Time Per Day, Average Updates Per Hour of Login, User's Assigned Items Per Status, Total Deleted Items, Total Created Items, Total Edited Items, and deleted items, created items, and edited items in time(daily)
+
+<screenshot showing user drop-down menu>
+[[File:user drop-down menu.png|thumb|center|alt=user drop-down menu|User Drop-down Menu]]
+
+<screenshot showing total login time by user>
+[[File:login time by user.png|thumb|center|alt=login time by user|Login Time by User]]
+
+In the deleted items, created items, and edited items in time(daily) category an additional drop down menu will appear with specific user names included.  
+
+<screenshot showing drop-down menu of users list>
+[[File:menu of users list.png|thumb|center|alt=menu of users list|Menu of Users List]]
+
+=ETL=
+
+==External Contributors Upload==
+
+=== Upload users ===
+A generic upload user can be created, or a specific upload user can be created. This user will have restricted access whereby they can upload data to the system and data will be scanned, synced, parsed and then stored as part of the Corroborator system. 
+
+=== GUI client for upload ===
+* A choice of
+
+** [http://cyberduck.ch/ Cyberduck] - Windows and Mac
+** Nautilus or Konqueror - Linux
+** Any SFTP or SCP client
+
+*Upload server address:
+** upload.corroborator.org
+
+==Upload conventions==
+
+===Naming===
+
+* CSV files must end with .csv.
+* MySQL files must end with .sql.
+* '''All''' other files that are to be imported '''must''' be accompanied by a metadata file named after the file it accompanies. This means that myvideo.mp4 must be accompanied by myvideo.txt. 
+
+All files that do not fall under the above naming conventions will not be imported.
