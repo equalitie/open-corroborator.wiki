@@ -103,7 +103,7 @@ Information about an Incident are:
 *Reason for update: a comment about the add/edit operation. This field is required
 
 ==Location==
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki/images/View_location.png|thumb|right|upright=1.2|Example of a Location]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/View_location.png]]
 Every Incident, Bulletin or Actor can be associated to a particular location. Locations are broken down into a hierarchal geographic categories including:
 *Governates
 *Districts
@@ -116,11 +116,12 @@ When selecting a Location, the user either chooses from the drop-down menu or be
 ==Events==
 Detail a particular action that has occurred as part of a Bulletin or an Incident. Each event requires a timespan and a reliability score. The latter is determined by the data analyst. An average of combined reliability scores of events in a given entity are used to determine the overall reliability score of an Incident or Bulletin.
 
-[[File:Events.png|thumb|center|upright=1.3|Example of an Event]]
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Events.png]]
 <div style="clear:{{{1|both}}};"></div>
 
 ==Status== 
-[[File:Status.png|right|thumb|upright=1.2|Example of a Status]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Status.png]]
 
 Each record of the three main entities in Corroborator is assigned a status. Status can be assigned automatically - on data import - or manualy by a data analyst. Every record that has been manually created or edited, must be assigned a status. Each Incident records and displays a history of assigned Status in the Revisions section. Possible statuses and their explanations include:
 
@@ -142,7 +143,7 @@ The system is composed of four sections as presented in the user interfaces: Cor
 Within each tab entity specific search results are displayed along with a faceted filtering panel. Entities can be viewed, edited and interrelated. The search system allows users to locate clusters of entities based on certain search criteria as well as save searches for later perusal. 
 
 === Incident ===
-[[File:Bulletin_main_-screenshot_showing_incident_tab_with_results-.png|thumb|right|upright=1.5|alt=Incident Main tab with results|Incident Tab Results]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_main_-screenshot_showing_incident_tab_with_results-.png]]
 
 The Incident tab displays all Incident results for the current search criteria. When the user first logs in the Incident tab will show the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Incidents currently assigned to the given user.
 
@@ -165,8 +166,8 @@ The full details for a given incident can be viewed in two forms, panel and expa
 By clicking on the 'Expand' button the Incident view will expand to fit the entire screen allowing to see all details in a horizontal layout. Showing different sections of the Incident side by side.
 
 {|style="margin: 0 auto;"
-|[[File:Bulletin_main_-screenshot_panel_view-_.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Panel View]]
-|[[File:Screen_shot_Expanded_View.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Expanded View]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_main_-screenshot_panel_view-_.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screen_shot_Expanded_View.png]]
 |}
 
 ====Edit Incident====
@@ -178,13 +179,13 @@ When editing or changing an Incident a version comment is always required. If a 
 It is also possible to edit a comment in expanded mode, as with the view expanded mode, the Incident will expand to fit the screen displaying the entities in a horizontal layout all.
 
 {|style="margin: 0 auto;"
-|[[File:Screen sot Expanded View.png|thumb|upright=1.5|alt=Panel Edit with Results|Panel Edit]]
-|[[File:Screenshot panel edit .png|thumb|upright=1.5|alt=Incident Expand edit with results|Expanded Edit]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screen sot Expanded View.png]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screenshot panel edit .png]]
 |}
 
 === Bulletin ===
 
-[[File:Bulletin main page.png|thumb|right|upright=1.7|alt=Bulletin Main tab with results|Bulletin Tab Results]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin main page.png]]
 As with the Incident tab the Bulletin tab displays all Bulletin results for the current search criteria. When the user first logs in the Bulletin tab will show the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Bulletins currently assigned to the given user.
 
 Bulletins are intended to represent and capture the unique properties of a piece of media or evidential data within the Corroborator system. Multiple Bulletins can be collected together within a single Incident, Bulletins can be interrelated with other Bulletins and Bulletins may be comprised of several Actor Roles.
@@ -203,8 +204,8 @@ The Bulletin view panel is as shown below and matches closely that of the Incide
 Again the Bulletin expanded view is similar to the Incident view, the key difference between Bulletins and Incidents is the ability to associated piece of media data with a given Bulletin. This is discussed further in the section [media related]
 
 {|style="margin: 0 auto;"
-|[[File:Bulletin_View_Panel.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Bulletin View Panel]]
-|[[File:Bulletin_Expanded_View.png|thumb|upright=1.5|alt=Bulletin Main tab with results|Bulletin Expanded View]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_View_Panel.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_Expanded_View.png]]
 |}
 
 ==== Edit Bulletin ====
@@ -214,13 +215,13 @@ In the same as with Incidents, the edit mode for Bulletins is entered by clickin
 In the edit view for a given Bulletin it is possible to associated, view and play associated media entities as well as to upload them.
 
 {|style="margin: 0 auto;"
-|[[File:Bulletin Panel Edit.png|thumb|upright=1.5|alt=Bulletin Panel with results|Bulletin Panel Edit]]
-|[[File:Bulletin Expand Edit.png|thumb|upright=1.5|alt=Bulletin Expanded with results|Bulletin Expand Edit]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin Panel Edit.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin Expand Edit.png]]
 |}
 
 === Actor ===
 
-[[File:Actor main page.png|thumb|upright=1.5|right|alt=Actor Main tab with results|Actor Tab Results]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor main page.png]]
 The Actor entity is designed to represent an individual or institution within the Corroborator dataset. Actors contain details about the Individual or Institution as well relationships to other entities, such as Bulletin and Incidents, as well as relations to other Actors. In the case of Bulletins and Incidents, Actors are related by the role they played, for example victim, perpetrator or detainee, as appropriate. 
 
 When related to other Actors the relationship is of types similar to familial, military or institutional. For example, a group of Actors may be related to each other as members of the same family and then related to a Bulletin or set of Bulletin in the role of victims.
@@ -238,8 +239,8 @@ Actor view is accessed in the same manner as for Bulletin and Incident by select
 This can be switched to the expanded view mode by selecting the 'Expand' button.
 
 {|style="margin: 0 auto;"
-|[[File:Actor Panel View.png|thumb|upright=1.5|alt=Actor Panel View tab with results|Actor Panel View]]
-|[[File:Actor Expanded View.png|thumb|upright=1.5|alt=Actor Expanded tab with results|Actor Expanded view]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Panel View.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Expanded View.png]]
 |}
 
 ==== Edit Actor ====
@@ -250,8 +251,8 @@ This mode can also be changed to expanded view by clicking the 'Expand' button. 
 
 
 {|style="margin: 0 auto;"
-|[[File:Actor Panel Edit.png|thumb|upright=1.5|alt=Actor Main tab with results|Actor Panel Edit]]
-|[[File:Actor Expanded Edit.png|thumb|upright=1.5|alt=Actor Expanded Edit tab with results|Actor Expanded Edit]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Panel Edit.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Expanded Edit.png]]
 |}
 
 === Location ===
@@ -267,15 +268,15 @@ Multiple locations may be added for Bulletin and Incident entities, while for Ac
 To remove a location simply click the 'X' symbol for the location to be removed while in edit mode for the given entity, the changes will be effected once the entitled has been saved.
 
 {|style="margin: 0 auto;"
-|[[File:Locations Auto-suggest.png|thumb|upright=1.5|alt=Location Audio Suggest with results|Location Auto-suggest]]
-|[[File:Locations Map Marker.png|thumb|upright=1.5|alt=Location Map Marker |Location Map Marker]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Locations Auto-suggest.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Locations Map Marker.png]]
 |}
 
 === Tags ===
 
 ==== Add Crimes, Sources, Labels ====
 
-[[File:crimes auto-suggest.png|thumb|right|upright=1.5|alt=Crimes Auto-suggest |Auto-suggest]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/crimes auto-suggest.png]]
 For Incident and Bulletin entities it is possible to tag an instance of the given entity with specific crime, source and label information. This information can be used as part of the faceted filtering discussed in section [facet-filter]. Each of these labels can be selected from the associated auto-suggest boxes for a given field:
 
 To remove an associated tag simply click the 'X' on the tag to be removed. Changes will be effected once the entity is saved.
@@ -287,19 +288,19 @@ To remove an associated tag simply click the 'X' on the tag to be removed. Chang
 
 To add a specific chronological event for either an Incident or Bulletin entity the 'Add Event' section is available in edit mode for both of these entities.
 
-[[File:add event template.png|thumb|center|upright=1.5|alt=Add Event |Add Event]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/add event template.png]]
 
 An event consists of a description, a comment, a confidence score and two date-time fields. The date time fields capture the window of time with in which a given event took places.
 
-[[File:Filled in Event.png|thumb|center|upright=1.5|alt=Filled In Event |Filled In Event]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Filled in Event.png]]
 
 Once the event details have been filled in it can be added to the currently edited Bulletin or Incident by clicking the 'Save Event' button.
 
-[[File:saved event.png|thumb|center|upright=1.5|alt=saved event |Saved Event]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/saved event.png]]
 
 Event's can be removed or edit by hovering over the event to be changed and clicking either the edit(replace with symbol) or delete(replace with symbol) buttons.
 
-[[File:hover over event.png|thumb|center|upright=1.5|alt=Hover Over Event |Hover Over Event]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/hover over event.png]]
 
 All changes to events will be effected once 'Save' is clicked for the main Bulletin or Incident being edited.
 
@@ -324,9 +325,9 @@ For Actors, it is possible to capture relationships with other actors through a 
 
 
 {|style="margin: 0 auto;"
-|[[File:entity example panel.png|thumb|upright=1.5|alt=Crimes related entity |Related Entity]]
-|[[File:bulletin  incident actor  related.png|thumb|upright=1.5|alt=bulletin/incident - actor  related search  with role drop-down |Related Items]]
-|[[File:actor relationship.png|thumb|upright=1.5|alt=actor relationship |Actor Relationship]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/entity example panel.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/bulletin  incident actor  related.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor relationship.png]]
 |}
 
 ==== Related Media ====
@@ -338,17 +339,17 @@ For Incidents and Bulletin entities it is possible to relate Media - images, vid
 For Actor entities, media can also be related but this media is used to represent the Actor's avatar. In this circumstance the media would be an image related to the Actor in question, a profile photograph or some other visual descriptor for the Actor.
 
 {|style="margin: 0 auto;"
-|[[File:Related media on edit panel.png|thumb|upright=1.5|alt=related media |Related Actor Search]]
-|[[File:actor avatar.png|thumb|upright=1.5|alt=actor avatar |Actor Avatar]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Related media on edit panel.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor avatar.png]]
 |}
 
 As well as relating media from already stored media, new media may be uploaded while in edit mode for Incidents, Bulletins or Actors. In this case media is selected from the user's local storage.
 
-[[File:upload dialog.png|thumb|center|upright=1.5|alt=upload dialog |Upload Dialog]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/upload dialog.png]]
 
 In this case, the user sets the File Label, File Type and selects the piece of media to be uploaded. Once 'Upload Media' is clicked the piece of media is automatically uploaded to the remote server and additional it is related to the currently edited entity.
 
-[[File:related media on edit panel.png|thumb|center|alt=related media |Related Media Edit]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/related media on edit panel.png]]
 
 The media will also be available for search and relation to other entities.
 
@@ -375,8 +376,8 @@ would match words like:
 This changes the behavior from exact to more broad. 
 
 {|style="margin: 0 auto;"
-|[[File:broad search and results.png|thumb|upright=1.5|alt=Broad Search Results |Broad Search Results]]
-|[[File:broad specific search results.png|thumb|upright=1.5|alt=Specific Search Results |Specific Search Results]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/broad search and results.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/broad specific search results.png]]
 |}
 
 ===Fuzzy search===
@@ -390,13 +391,13 @@ will return results for the similar terms such as
 For terms that may be more than a certain distance from a word the symbol '*' can be appended after the individual words of a search term.
 
 {|style="margin: 0 auto;"
-|[[File:fuzzy search results.png|thumb|upright=1.5|alt=Fuzzy Search Results |Fuzzy Search Results]]
-|[[File:keyword search.png|thumb|upright=1.5|alt=Keyword Search Results |Keyword Search Results]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/fuzzy search results.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/keyword search.png]]
 |}
 
 == Advanced Boolean search ==
 
-[[File:boolean search.png|thumb|right|upright=1.5|alt=boolean search |Boolean Search]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/boolean search.png]]
 
 Users can further narrow their search results by employing 'Boolean Search' this advanced search option allows users to directly enter boolean statements which allow more exact and precise matching, while still accounting for spelling variations or mistakes.
 
@@ -416,26 +417,26 @@ Search is conducted on all fields for each entity. The search works by collectin
 
 To allow users to retain narrowed searches across multiple login sessions Corroborator provides a saved search interface.
 
-[[File:search drop-down menu.png|thumb|center|upright=1.5|alt=search drop-down menu |Search Drop-down Menu]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/search drop-down menu.png]]
 
 The Saved search option will automatically save the current search and facets applied. The user can give the saved search a descriptive title to allow differentiation between different working searches.
 
-[[File:saved search dialog.png|thumb|center|upright=1.5|alt=search saved search dialog |Saved Search Dialog]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/saved search dialog.png]]
 
 By selecting the "Share search with other users" option the saved search can be made globally available to all other Corroborator users.
 
 == Filters ==
 Each Incident, Bulletin and Actor results tab contains a faceted filtering panel allowing the user to further refine and hone their search.
 
-[[File:faceted filter panel.png|thumb|center|alt=faceted filter panel |Faceted Filter Panel]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/faceted filter panel.png]]
 
 A facet can be applied by clicking on each individually.
 
-[[File:detail facet.png|thumb|center|alt=detail facet |Detail Showing Facet]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/detail facet.png]]
 
 Once a facet is a applied it is shown as active at the top of the filter panel.
 
-[[File:active facet.png|thumb|center|alt=active facet |Detail Showing Active Facet]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/active facet.png]]
 
 To remove a facet the user can simply click the 'X' next to a given facet and it will be removed from the search criteria. Facets are applied as an ORing which means that results will be returned that match either or any of the facets applied.
 
@@ -443,7 +444,7 @@ To remove a facet the user can simply click the 'X' next to a given facet and it
 
 The Incident faceted filter panel allows the users to further narrow their search results specifically in respect of the returned Actor entities. This can be seen as a directed search with the main Incident search results. 
 
-[[File:Incident facet panel.png|thumb|center|alt=Incident facet panel |Incident Facet Panel]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Incident facet panel.png]]
 
 *Selection filters: Crime, Assigned to, Status, Labels, Locations
 *Range filters: Date, Reliability score (searches inside events?)
@@ -473,7 +474,7 @@ The Bulletin faceted filter panel allows the users to further narrow their searc
 
 The Actor faceted filter panel allows the users to further narrow their search results specifically in respect of the returned Actor entities. This can be seen as a directed search with the main Actor search results. 
 
-[[File:Actor-filtering.png|thumb|center|alt=Actor filter panel|Actor filter panel]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor-filtering.png]]
 
 *Selection filters: Child/Adult, Sex, Civilian/Non, Ethnicity, Nationality
 *Range filters: Age, DOB
@@ -500,24 +501,24 @@ The Actor faceted filter panel allows the users to further narrow their search r
 
 For each user upon login a user:<username> facet is applied. This automatically loads that user's assigned Incidents, Bulletins and Actors to their respective tabs. This is intended to allow users immediate access to their current assigned work. 
 
-[[File:user facet applied.png|thumb|center|alt=User Facet Applied|User Facet Applied]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/user facet applied.png]]
 
 
 To view all entities the facet can be removed by clicking the 'X' for the user facet.
 
-[[File:detail of user facet.png|thumb|center|alt=Detail of User Facet|Detail of User Facet]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/detail of user facet.png]]
 
 = Administration =
 
 The Admin UI is available for Administrator users by clicking the 'Administration' link in the top left hand corner of the Corroborator interface:
 
 <screen shot showing detail of admin button>
-[[File:detail of admin button.png|thumb|center|alt=admin button|Admin Button]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/detail of admin button.png]]
 
 The admin Ui allows administrators add/remove/update users and other system entities such as locations, sources and crimes as well as to view versions of saved entities and to retrieve or restore deleted entities.
 
 <screenshot showing admin home>
-[[File:admin home.png|thumb|center|alt=admin home|Admin Home]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/admin home.png]]
 
 ==Managing entities==
 
@@ -526,34 +527,34 @@ The admin Ui allows administrators add/remove/update users and other system enti
 To add a new location to the current system select the 'Location' link on the left handside of the admin UI.
 
 <screenshot showing admin ui with location highlighted>
-[[File:locations highlighted.png|thumb|center|alt=locations highlighted|Admin Location Highlighted]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/locations highlighted.png]]
 
 From the Location screen it is possible to see all currently setup locations for a given Corroborator interface. To add a new location, simply click the "Add location button'.
 
 <screenshot showing admin location page>
-[[File:Admin Location Page.png|thumb|center|alt=Admin Location Page|Admin Location Page]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin Location Page.png]]
 
 The Location edit screen will appear and the user can enter the prescient details for the new location. Note: Name, Latitude and Longitude are required for new locations. To save new location or to continue adding new locations click either the 'Save Location' or 'Save and add new' button as appropriate.
 
 <screenshot showing admin location edit page>
-[[File:admin location.png|thumb|center|alt=admin location|Admin Location]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/admin location.png]]
 
 === Add new label/source/crime ===
 
 The process for adding labels, sources and crimes is the same as for adding a new location, however, the details and required fields differ. Begin by selecting the appropriate entity from the admin home page.
 
 <screenshot showing admin ui with label highlighted>
-[[File:admin ui label.png|thumb|center|alt=admin ui label highlighted|Admin UI]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/admin ui label.png]]
 
 Add a new entity by clicking the add entity button.
 
 <screenshot showing admin label page>
-[[File:admin label.png|thumb|center|alt=admin label|Admin Label Page]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/admin label.png]]
 
 Fill in the entity details as required then click save or add another as appropriate.
 
 <screenshot showing admin label edit page>
-[[File:admin label edit.png|thumb|center|alt=admin label edit|Admin Label Edit Page]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/admin label edit.png]]
 
 New entities will be available in the Corroborator interface immediately(warning: this is not currently true but will be fixed)
 
@@ -565,18 +566,18 @@ To access the history for an entity select the entity from the admin panel, and 
 
 <screenshot showing entity list page, with entity to be viewed highlighted.>
 
-[[File:entity list page.png|thumb|center|alt=entity list page|Entity List Page]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/entity list page.png]]
 
 
 From the entities view page, click the 'History' button.
 
 <screenshot showing admin history button >
 
-[[File:history button.png|thumb|center|alt=history button|History Button]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/history button.png]]
 
 <screenshot showing admin entity history >
 
-[[File:entity history.png|thumb|center|alt=entity history|Entity History]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/entity history.png]]
 
 
 To revert to a previous version of an entity click
@@ -587,17 +588,17 @@ Entities deleted within the Corroborator system can be recovered by Admin users 
 
 <screenshot showing admin deleted entity button detail>
 
-[[File:deleted entity button.png|thumb|center|alt=deleted entity button|Deleted Entity Button]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/deleted entity button.png]]
 
 From the entities view page simply click 'recover deleted entities'. A list of previously deleted entities will be displayed allowing the user to recover the desired entity.
 
 <screenshot showing admin deleted entity list>
 
-[[File:deleted entity list.png|thumb|center|alt=deleted entity list|Deleted Entity List]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/deleted entity list.png]]
 
 <screenshot showing admin retrieval of deleted entity >
 
-[[File:admin retrieval.png|thumb|center|alt=admin retrieval|Admin Retrieval]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/admin retrieval.png]]
 
 ==User Management==
 
@@ -610,14 +611,14 @@ Reporting graphically displays incidents, bulletins, actors and users according 
 
 <screenshot showing the reporting tab selected>
 
-[[File:reporting tab.png|thumb|center|alt=reporting tab selected|Reporting Tab Selected]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/reporting tab.png]]
 
 Reporting Incidents
 
 Incidents can be viewed by Status, Labels, Crimes, Locations, Incidents over time, and Confidence Score.
 
 <screenshot showing incident drop-down menu>
-[[File:incident drop-down.png|thumb|center|alt=incident drop-down|Incident Drop-Down]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/incident drop-down.png]]
 
 When a item is selected a graph will appear in the main window.  
 
@@ -626,18 +627,18 @@ When a item is selected a graph will appear in the main window.
 
 
 <screenshot showing confidence score>
-[[File:confidence score.png|thumb|center|alt=Confidence Score|Confidence Score]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/confidence score.png]]
 
 Reporting Bulletins
 
 Bulletins can be viewed by Status, Labels, Type, Sources, Bulletins over time, Confidence Score, and Number of Sources.
 
 <screenshot showing Bulletin drop-down menu>
-[[File:Bulletin drop-down menu.png|thumb|center|alt=Bulletin drop-down menu|Bulletin Drop-down Menu]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin drop-down menu.png]]
 <screenshot showing bulletins over time>
-[[File:bulletins over time.png|thumb|center|alt=bulletins over time|Bulletins Over Time]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/bulletins over time.png]]
 <screenshot showing labels>
-[[File:showing labels.png|thumb|center|alt=showing labels|Showing Labels]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/showing labels.png]]
 
 
 Reporting Actors
@@ -645,27 +646,27 @@ Reporting Actors
 Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, Status, and Actors over Time
 
 <screenshot showing Actor drop-down menu>
-[[File:Actor drop-down menu.png|thumb|center|alt=Actor drop-down menu|Actor Drop-down Menu]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor drop-down menu.png]]
 
 <screenshot showing actor role>
-[[File:actor role.png|thumb|center|alt=actor role|Actor Role]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor role.png]]
 <screenshot showing actor location>
-[[File:actor location.png|thumb|center|alt=actor location|Actor Location]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor location.png]]
 
 Reporting Users
 
 Users can be viewed by Total Login Time Per User, User Login Time Per Day, Average Updates Per Hour of Login, User's Assigned Items Per Status, Total Deleted Items, Total Created Items, Total Edited Items, and deleted items, created items, and edited items in time(daily)
 
 <screenshot showing user drop-down menu>
-[[File:user drop-down menu.png|thumb|center|alt=user drop-down menu|User Drop-down Menu]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/user drop-down menu.png]]
 
 <screenshot showing total login time by user>
-[[File:login time by user.png|thumb|center|alt=login time by user|Login Time by User]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/login time by user.png]]
 
 In the deleted items, created items, and edited items in time(daily) category an additional drop down menu will appear with specific user names included.  
 
 <screenshot showing drop-down menu of users list>
-[[File:menu of users list.png|thumb|center|alt=menu of users list|Menu of Users List]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/menu of users list.png]]
 
 =ETL=
 
