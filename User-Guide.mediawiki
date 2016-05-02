@@ -185,8 +185,7 @@ It is also possible to edit a comment in expanded mode, as with the view expande
 
 === Bulletin ===
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_main_-screenshot_panel_view-_.png]]
-
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin main page.png]]
 As with the Incident tab the Bulletin tab displays all Bulletin results for the current search criteria. When the user first logs in the Bulletin tab will show the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Bulletins currently assigned to the given user.
 
 Bulletins are intended to represent and capture the unique properties of a piece of media or evidential data within the Corroborator system. Multiple Bulletins can be collected together within a single Incident, Bulletins can be interrelated with other Bulletins and Bulletins may be comprised of several Actor Roles.
