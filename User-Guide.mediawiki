@@ -1,5 +1,10 @@
-=Overview=
-Corroborator is intended to help journalists, researchers and civil society activists cope with modern large scale data. It is designed to help analysts create verifiable chronologies of events (Incidents) based on information submitted from a multitude of sources (Bulletins) often involving one or many people (Actors). The analyst assigns confidence/reliability scores for submitted Bulletins whether a news report from the Internet or a video from a reporter. Corroborator will cluster these scores and present an overall confidence marker helping the analyst determine the validity of an Incident. 
+=What is Corroborator=
+
+Stories are powerful tools to describe reality and expose misdeeds and abuses. But to tell a compelling story, one has to connect the dots, and often what journalists, researchers and civil society activists have are only scattered pieces of data that can be difficult to make sense of.
+
+A story is made of characters whose actions unfold over time in a specific setting. To tell a story, a journalist, researcher or activist needs to interpret the data they have gathered, identifying and connecting the involved characters, or Actors, with the events and places in which they act. Eventually, the story they create needs to be fact-checked, by verifying the reliability of the data on which the story is based and by ascertaining that all dots have been properly connected.
+
+Corroborator is a tool that helps journalists and activists in this complicated task, and makes it easier to cope with modern large scale data. It is designed to help analysts create stories characterized by verifiable chronologies of events (Incidents) based on information submitted from a multitude of sources (Bulletins) often involving one or many people (Actors). The analyst assigns confidence/reliability scores for submitted Bulletins, whether a news report from the Internet or a video from a reporter. Corroborator will cluster these scores and present an overall confidence marker helping the analyst determine the validity of an Incident. 
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Corroborator_schema_simple.png]]
 
