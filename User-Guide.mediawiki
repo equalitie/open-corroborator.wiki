@@ -6,7 +6,7 @@ A story is made of characters whose actions unfold over time in a specific setti
 
 Corroborator is a tool that helps journalists and activists in this complicated task, and makes it easier to cope with modern large scale data. It is designed to help analysts create stories characterized by verifiable chronologies of events (Incidents) based on information submitted from a multitude of sources (Bulletins) often involving one or many people (Actors). The analyst assigns confidence/reliability scores for submitted Bulletins, whether a news report from the Internet or a video from a reporter. Corroborator will cluster these scores and present an overall confidence marker helping the analyst determine the validity of an Incident. 
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Corroborator_schema_simple.png]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Corroborator_scheme_simple.png]]
 
 
 ==Actors==
