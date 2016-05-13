@@ -271,8 +271,8 @@ Actor view is accessed in the same manner as for Bulletin and Incident by select
 This can be switched to the expanded view mode by selecting the "Expand" button.
 
 {|style="margin: 0 auto;"
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Panel View.png]]
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Expanded View.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor_Panel_View.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor_Expanded_View.png]]
 |}
 
 ==== Edit Actor ====
