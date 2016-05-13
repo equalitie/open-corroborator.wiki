@@ -509,7 +509,7 @@ To view all entities the facet can be removed by clicking the "X" for the user f
 Some functionalities of Corroborator, like adding Locations or Sources, can only be accessed through the Administration interface, which is restricted to Administrator users.
 Administrator users can access the Administration interface by clicking the "Administration" link in the top left hand corner of the Corroborator interface, next to "Main" and "Reporting":
 
-<screen shot showing detail of admin button>
+<screenshot showing detail of admin button>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_of_admin_button.png]]
 
 The Administration interface allows administrators to add, remove or update users and other system entities such as locations, sources and crimes, as well as to view versions of saved entities and to retrieve or restore deleted entities.
