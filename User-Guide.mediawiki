@@ -521,36 +521,30 @@ The Administration interface allows administrators to add, remove or update user
 
 To add a new location to the current system, select the "Location" link on the left-hand side of the Administration interface.
 
-<screenshot showing Administration interface with location highlighted>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Locations_highlighted.png]]
 
 From the Location screen it is possible to see all currently set up locations for a given Corroborator interface. To add a new location, simply click the "Add location" button.
 
-<screenshot showing admin location page>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_Location_Page.png]]
 
 The Location edit screen will appear and the user can enter the details for the new location.
 
 **Important Note:** Name, Latitude and Longitude are required for new locations. To save a new location or to continue adding new locations, click either the "Save" or "Save and add another" button as appropriate.
 
-<screenshot showing admin location edit page>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_location.png]]
 
 === Add new label/source/crime ===
 
 The process for adding labels, sources and crimes is the same as for adding a new location. However, the details and required fields differ. Begin by selecting the appropriate entity from the admin home page.
 
-<screenshot showing admin ui with label highlighted>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_ui_label.png]]
 
 Add a new entity by clicking the "Add" button corresponding to the relevant kind of entity.
 
-<screenshot showing admin label page>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_label.png]]
 
 Fill in the entity details as required, then click "Save" or "Save and add another" as appropriate.
 
-<screenshot showing admin label edit page>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_label_edit.png]]
 
 New entities will be available in the Corroborator interface immediately.
@@ -561,18 +555,11 @@ All entities edited within the Corroborator system are tracked by version. All v
 
 To access the history for an entity, select the entity from the admin panel, and on the click the link for the entity in question in the list of all entities.
 
-<screenshot showing entity list page, with entity to be viewed highlighted.>
-
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Entity_list_page.png]]
-
 
 From the entity view page, click the "History" button in the top right corner.
 
-<screenshot showing admin history button >
-
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/History_button.png]]
-
-<screenshot showing admin entity history >
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Entity_history.png]]
 
@@ -583,17 +570,11 @@ To revert to a previous version of an entity, click on that version and then pre
 
 Entities deleted within the Corroborator system can be recovered by Admin users via that entities list page view in the admin panel.
 
-<screenshot showing admin deleted entity button detail>
-
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Deleted_entity_button.png]]
 
 From the entities view page, simply click the "Recover deleted entities" button in the top right corner. A list of previously deleted entities will be displayed allowing the user to recover the desired entity.
 
-<screenshot showing admin deleted entity list>
-
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Deleted_entity_list.png]]
-
-<screenshot showing admin retrieval of deleted entity >
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_retrieval.png]]
 
