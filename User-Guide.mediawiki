@@ -283,8 +283,8 @@ This mode can also be changed to expanded view by clicking the "Expand" button. 
 
 
 {|style="margin: 0 auto;"
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Panel Edit.png]]
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor Expanded Edit.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor_Panel_Edit.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor_Expanded_Edit.png]]
 |}
 
 === Location ===
