@@ -580,8 +580,73 @@ From the entities view page, simply click the "Recover deleted entities" button 
 
 ==User Management==
 
+To add users and manage their permissions, go to the "Authentication and Authorization" section in the Administration interface, where you can create new users, manage existing ones and create groups with particular permissions to which you can assign your users.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminAuthentication_Authorization.png]]
+
+===Create a new user===
+
+To create a new user, go to the "Authentication and Authorization" section in the Administration interface and click the "Add" button next to "Users", or else click "Users" and then click the "Add user" button in the right top corner of the Users page.
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin6.png]]
+
+To create a user, you only need a user name and a strong password. Fill in the form, then click "Save" or "Save and add another" as appropriate.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin7.png]]
+
+After you click "Save", the edit page for the new user opens: this is where you can change the user's password, add details on their profile or assign them permissions (see "Manage users" below).
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminNewUserCreated.png]]
+
+=== Delete users ===
+
+To delete users, edit their details or assign them permissions, access the Users page by clicking on "Users" in the "Authentication and Authorization" section of the Administration interface.
+
+To delete a user, check the option button next to the relevant user name, then select "Delete selected users" in the "Action" drop-down menu and click the "Go" button". A prompt will ask you for confirmation: click "Yes, I'm sure".
+
+{|style="margin: 0 auto;"
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin9.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin10.png]]
+|}
 
 
+=== Manage users ==
+
+To change a user's password or other details and to assign them permissions such as the possibility of editing particular items in the Corroborator Main Interface or accessing the Administration panel, click the relevant user in the Users page to go to its edit page.
+
+To change the user's password, click the link in the "Password" section as illustrated in the picture. In the "Change password" form that will open, enter a strong password twice and then click the "Change password" button.
+
+{|style="margin: 0 auto;"
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin12.png]]
+|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin13.png]]
+|}
+
+The user's edit page is also where you can add information on the user's first and last name and on their email address.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserInfo.png]]
+
+In this page you can also manage the user's permissions.
+
+You can choose between three pre-set options:
+
+* Active - Designates whether this user should be treated as active. You can choose to unselect this instead of deleting an account.
+* Staff status - Designates whether the user can log into this admin site.
+* Superuser status - Designates that this user has all permissions without explicitly assigning them one by one.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserPermissions1.png]]
+
+In addition, you can assign the user to one or more groups, giving them all the permissions granted to these groups: in the "Groups" section, select the relevant group(s) in the "Available groups" window and click the right arrow to move the relevant group(s) to the "Chosen groups" window.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUser_Groups.png]]
+
+You can also select the user's permissions one by one in the "User permissions" form. As with groups, you can select the desired permissions in the "Available user permissions" window and move them to the "Chosen user permissions" box to assign them to the user.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserPermissions2.png]]
+
+When you're satisfied with your user's profile and permissions, click the "Save" button: your changes will come into effect immediately.
+
+In the user edit form you can also see the "Important dates" for that user, including the last time the user logged in and the date when the user was created. In the left bottom corner, you will also find a "Delete" button, as another way of deleting a user.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin16.png]]
 
 =Reporting=
 
