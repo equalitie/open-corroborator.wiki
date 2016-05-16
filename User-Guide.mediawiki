@@ -609,7 +609,7 @@ To delete a user, check the option button next to the relevant user name, then s
 |}
 
 
-=== Manage users ==
+=== Manage users ===
 
 To change a user's password or other details and to assign them permissions such as the possibility of editing particular items in the Corroborator Main Interface or accessing the Administration panel, click the relevant user in the Users page to go to its edit page.
 
