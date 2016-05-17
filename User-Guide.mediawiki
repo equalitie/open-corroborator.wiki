@@ -677,9 +677,6 @@ To produce graphs on the data you have gathered and connected in Corroborator, g
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting8.png]]
 
 The "Reporting" section graphically displays incidents, bulletins, actors and users according to parameters in a drop-down menu.
-
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Reporting_tab.png]]
-
 When an item is selected, a graph will appear in the main window.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting9.png]]
