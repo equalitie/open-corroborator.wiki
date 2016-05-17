@@ -503,7 +503,6 @@ To view all entities the facet can be removed by clicking the "X" for the user f
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_of_user_facet.png]]
 
 
-
 = Administration =
 
 Some functionalities of Corroborator, like adding Locations or Sources, can only be accessed through the Administration interface, which is restricted to Administrator users.
@@ -529,7 +528,7 @@ From the Location screen it is possible to see all currently set up locations fo
 
 The Location edit screen will appear and the user can enter the details for the new location.
 
-**Important Note:** Name, Latitude and Longitude are required for new locations. To save a new location or to continue adding new locations, click either the "Save" or "Save and add another" button as appropriate.
+'''Important Note:''' Name, Latitude and Longitude are required for new locations. To save a new location or to continue adding new locations, click either the "Save" or "Save and add another" button as appropriate.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_location.png]]
 
@@ -681,36 +680,41 @@ The "Reporting" section graphically displays incidents, bulletins, actors and us
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Reporting_tab.png]]
 
+When an item is selected, a graph will appear in the main window.
 
-==Reporting Incidents==
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting9.png]]
+
+By hovering over each section of the graphs, more details will appear in a pop-up window.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting5.png]]
+
+As in the "Main" section, a filter can be applied to data visualization too. See "Filters" above.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingFilter.png]]
+
+
+===Reporting Incidents===
 
 Incidents can be viewed by Status, Labels, Crimes, Location, Incidents over time, and Confidence Score.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingIncidents.png]]
 
-When an item is selected, a graph will appear in the main window.
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting9.png]]
-
-==Reporting Bulletins==
+===Reporting Bulletins===
 
 Bulletins can be viewed by Status, Labels, Sources, Type, Location, Bulletins over time, Confidence Score and Number of Sources.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingBulletins.png]]
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting5.png]]
 
-By hovering over each section of the graphs, more details will appear in a pop-up window.
-
-
-==Reporting Actors==
+===Reporting Actors===
 
 Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, Status and Actors over Time
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingActors.png]]
 
 
-==Reporting Users==
+===Reporting Users===
 
 Users can be viewed by Total login time by User, User Login time Per Day, Average updates per hour of login, User's Assigned items Per Status, Total deleted items, Total created items, Total edited items, and Deleted items, created items, and edited items in time (daily).
 
