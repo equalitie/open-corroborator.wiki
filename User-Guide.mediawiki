@@ -688,7 +688,7 @@ By hovering over each section of the graphs, more details will appear in a pop-u
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting5.png]]
 
-As in the "Main" section, a filter can be applied to data visualization too. See "Filters" above.
+As in the "Main" section, a filter can be applied to data visualization too. See [[User-Guide#Filters | "Filters"]] above.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingFilter.png]]
 
