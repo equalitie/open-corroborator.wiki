@@ -671,11 +671,13 @@ A prompt will ask you for confirmation: click "Yes, I'm sure" and the group will
 
 =Reporting=
 
-...
+Corroborator is a powerful tool not only to create stories, but also to visualize them: all data entered in Corroborator can be turned into graphs that can be then used to analyze the incidents and produce reports. This is what the "Reporting" section is for.
 
-Reporting graphically displays incidents, bulletins, actors and users according to parameters in a drop-down menu.  
+To produce graphs on the data you have gathered and connected in Corroborator, go to the "Reporting" section by clicking on "Reporting" on the right-hand side of the top bar.
 
-<screenshot showing the reporting tab selected>
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting8.png]]
+
+The "Reporting" section graphically displays incidents, bulletins, actors and users according to parameters in a drop-down menu.  
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/reporting tab.png]]
 
@@ -683,27 +685,23 @@ Reporting Incidents
 
 Incidents can be viewed by Status, Labels, Crimes, Locations, Incidents over time, and Confidence Score.
 
-<screenshot showing incident drop-down menu>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/incident drop-down.png]]
 
 When a item is selected a graph will appear in the main window.  
 
-<screenshot showing crimes selected>
 [[File:crimes selected.png|thumb|center|alt=incident crimes selected|Crimes Selected]]
 
 
-<screenshot showing confidence score>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/confidence score.png]]
 
 Reporting Bulletins
 
 Bulletins can be viewed by Status, Labels, Type, Sources, Bulletins over time, Confidence Score, and Number of Sources.
 
-<screenshot showing Bulletin drop-down menu>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin drop-down menu.png]]
-<screenshot showing bulletins over time>
+
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/bulletins over time.png]]
-<screenshot showing labels>
+
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/showing labels.png]]
 
 
@@ -711,52 +709,20 @@ Reporting Actors
 
 Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, Status, and Actors over Time
 
-<screenshot showing Actor drop-down menu>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor drop-down menu.png]]
 
-<screenshot showing actor role>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor role.png]]
-<screenshot showing actor location>
+
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor location.png]]
 
 Reporting Users
 
 Users can be viewed by Total Login Time Per User, User Login Time Per Day, Average Updates Per Hour of Login, User's Assigned Items Per Status, Total Deleted Items, Total Created Items, Total Edited Items, and deleted items, created items, and edited items in time(daily)
 
-<screenshot showing user drop-down menu>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/user drop-down menu.png]]
 
-<screenshot showing total login time by user>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/login time by user.png]]
 
 In the deleted items, created items, and edited items in time(daily) category an additional drop down menu will appear with specific user names included.  
 
-<screenshot showing drop-down menu of users list>
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/menu of users list.png]]
-
-=ETL=
-
-==External Contributors Upload==
-
-=== Upload users ===
-A generic upload user can be created, or a specific upload user can be created. This user will have restricted access whereby they can upload data to the system and data will be scanned, synced, parsed and then stored as part of the Corroborator system. 
-
-=== GUI client for upload ===
-* A choice of
-
-** [http://cyberduck.ch/ Cyberduck] - Windows and Mac
-** Nautilus or Konqueror - Linux
-** Any SFTP or SCP client
-
-*Upload server address:
-** upload.corroborator.org
-
-==Upload conventions==
-
-===Naming===
-
-* CSV files must end with .csv.
-* MySQL files must end with .sql.
-* '''All''' other files that are to be imported '''must''' be accompanied by a metadata file named after the file it accompanies. This means that myvideo.mp4 must be accompanied by myvideo.txt. 
-
-All files that do not fall under the above naming conventions will not be imported.
