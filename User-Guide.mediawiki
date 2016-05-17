@@ -373,10 +373,7 @@ For Bulletin entities, it is possible to relate Media - images, videos, document
 
 For Actor entities, media can also be related but this is used to represent the Actor's avatar. In this circumstance, the media would be an image related to the Actor in question, a profile photograph or some other visual descriptor for the Actor.
 
-{|style="margin: 0 auto;"
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Related_media_on_edit_panel.png]]
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor_avatar.png]]
-|}
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor_avatar.png]]
 
 As well as relating media from already stored media, new media may be uploaded while in edit mode for Bulletins or Actors. In this case media is selected from the user's local storage.
 
