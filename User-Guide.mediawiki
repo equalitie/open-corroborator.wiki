@@ -677,52 +677,47 @@ To produce graphs on the data you have gathered and connected in Corroborator, g
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting8.png]]
 
-The "Reporting" section graphically displays incidents, bulletins, actors and users according to parameters in a drop-down menu.  
+The "Reporting" section graphically displays incidents, bulletins, actors and users according to parameters in a drop-down menu.
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/reporting tab.png]]
-
-Reporting Incidents
-
-Incidents can be viewed by Status, Labels, Crimes, Locations, Incidents over time, and Confidence Score.
-
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/incident drop-down.png]]
-
-When a item is selected a graph will appear in the main window.  
-
-[[File:crimes selected.png|thumb|center|alt=incident crimes selected|Crimes Selected]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Reporting_tab.png]]
 
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/confidence score.png]]
+==Reporting Incidents==
 
-Reporting Bulletins
+Incidents can be viewed by Status, Labels, Crimes, Location, Incidents over time, and Confidence Score.
 
-Bulletins can be viewed by Status, Labels, Type, Sources, Bulletins over time, Confidence Score, and Number of Sources.
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingIncidents.png]]
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin drop-down menu.png]]
+When an item is selected, a graph will appear in the main window.
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/bulletins over time.png]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting9.png]]
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/showing labels.png]]
+==Reporting Bulletins==
+
+Bulletins can be viewed by Status, Labels, Sources, Type, Location, Bulletins over time, Confidence Score and Number of Sources.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingBulletins.png]]
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting5.png]]
+
+By hovering over each section of the graphs, more details will appear in a pop-up window.
 
 
-Reporting Actors
+==Reporting Actors==
 
-Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, Status, and Actors over Time
+Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, Status and Actors over Time
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Actor drop-down menu.png]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingActors.png]]
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor role.png]]
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/actor location.png]]
+==Reporting Users==
 
-Reporting Users
+Users can be viewed by Total login time by User, User Login time Per Day, Average updates per hour of login, User's Assigned items Per Status, Total deleted items, Total created items, Total edited items, and Deleted items, created items, and edited items in time (daily).
 
-Users can be viewed by Total Login Time Per User, User Login Time Per Day, Average Updates Per Hour of Login, User's Assigned Items Per Status, Total Deleted Items, Total Created Items, Total Edited Items, and deleted items, created items, and edited items in time(daily)
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingUsers.png]]
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/user drop-down menu.png]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting7.png]]
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/login time by user.png]]
+In the Deleted items, created items, and edited items in time (daily) category, an additional drop-down menu will appear with specific user names included.
 
-In the deleted items, created items, and edited items in time(daily) category an additional drop down menu will appear with specific user names included.  
-
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/menu of users list.png]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting10.png]]
