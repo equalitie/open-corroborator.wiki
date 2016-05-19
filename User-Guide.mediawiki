@@ -487,21 +487,21 @@ To remove a facet, simply clicking the "X" next to a given facet will remove it 
 
 The Incident faceted filter panel allows the users to further narrow their search results specifically with respect to the returned Incident entities.
 
-*Selection filters: Incident Location, Status, Crimes, Assigned User, Incident Labels, Date of creation
+* '''Selection filters:''' Incident Location, Status, Crimes, Assigned User, Incident Labels, Date of creation
 
 
 ==== Bulletin filters ====
 
 The Bulletin faceted filter panel allows the users to further narrow their search results specifically with respect to the returned Bulletin entities.
 
-*Selection filters: Bulletin Location, Sources, Status, Assigned User, Bulletin Labels, Date of creation
+* '''Selection filters:''' Bulletin Location, Sources, Status, Assigned User, Bulletin Labels, Date of creation
 
 
 ==== Actor filters ====
 
 The Actor faceted filter panel allows the users to further narrow their search results specifically with respect to the returned Actor entities.
 
-*Selection filters: Current Location, Place of Birth, Civilian/Non-Civilian, Religion, Sex, Age, Date of Birth
+* '''Selection filters:''' Current Location, Place of Birth, Civilian/Non-Civilian, Religion, Sex, Age, Date of Birth
 
 
 ==== User Home Facet ====
