@@ -28,7 +28,7 @@ The CUI is localized in English, Russian and Arabic. The language can be selecte
 
 ==Main Corroborator User Interface==
 
-The Main section of the CUI is subdivided into 3 tabs for adding and editing Incidents, Bulletins and Actors, with an advanced search function for each of them.
+The Main section of the CUI is subdivided into 3 tabs for adding and editing '''Incidents''', '''Bulletins''' and '''Actors''', with an advanced '''Search and Filtering''' function for each of them.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain1.png]]
 
@@ -55,7 +55,7 @@ Incident results are shown in their truncated format displaying their main infor
 
 By default, only the top 1000 matching Incidents are returned. All searches are conducted across the entire datastore, but for efficiency the results are truncated. 
 
-Returned Incident search results can be sorted, ascending/descending, in terms of Title, Date, Confidence Score, Location and Status.
+Returned Incident search results can be sorted, ascending/descending, in terms of Title, Date, Confidence Score, Location and Status, by clicking on the corresponding term in the brown bar above the entities list.
 
 
 ====Information about Incidents====
@@ -76,6 +76,7 @@ Returned Incident search results can be sorted, ascending/descending, in terms o
 
 =====Location=====
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/View_location.png]]
+
 Every Incident, Bulletin or Actor can be associated to a particular location. Locations are broken down into hierarchical geographic categories including:
 *Governates
 *Districts
