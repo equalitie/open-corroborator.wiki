@@ -236,7 +236,7 @@ An actor's profile contains the following information:
 * '''Religion'''
 * '''Spoken dialects'''
 * '''Related Actors:''' [[User-Guide#Actors|Actors]] who are connected to the Actor. Only existing Actors can be  added. If there is an Actor who is related to the specific Actor but does not exist yet, it should be [[User-Guide#Add_an_Actor|added]] and then it can be related to the relevant Actor. The relation between the related Actors must be  specified. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related  Incidents/Bulletins/Actors]]
-* '''Actor Image:''' add an image for the Actor. You can search for an image from the [[User-Guide#Media|Media]], or upload a new one
+* '''Actor Image:''' add an image for the Actor. You can search for an image from the [[User-Guide#Related_Media-2|Media]], or upload a new one
 *''' [[User-Guide#Status|Status]] '''
 * '''Comment:''' a comment about the add/edit operation. This field is required
 
