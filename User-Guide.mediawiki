@@ -203,7 +203,7 @@ In the edit view for a given Bulletin, it is possible to associate, view and pla
 
 === Actors ===
 
-Actors capture individuals or groups who play some part in the events under scrutiny, and can be associated with an [[User-Guide#Incidents | Incident]] or [[User-Guide#Bulletins | Bulletin]] through Role assignment. In addition, Actors can be clustered into groups as family members, elements of a structured institution - such as military or governmental bodies - or stakeholders.
+Actors capture individuals or groups who play some part in the events under scrutiny, and can be associated with an [[User-Guide#Incidents | Incident]] or [[User-Guide#Bulletins | Bulletin]] through [[User-Guide#role role]] assignment. In addition, Actors can be clustered into groups as family members, elements of a structured institution - such as military or governmental bodies - or stakeholders.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain5.png]]
 
