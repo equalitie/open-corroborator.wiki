@@ -2,9 +2,9 @@
 
 Stories are powerful tools to describe reality and expose misdeeds and abuses. But to tell a compelling story, one has to connect the dots, and often what journalists, researchers and civil society activists have are only scattered pieces of data that can be difficult to make sense of.
 
-A story is made of characters whose actions unfold over time in a specific setting. To tell a story, a journalist, researcher or activist needs to interpret the data they have gathered, identifying and connecting the involved characters, or Actors, with the events and places in which they act. Eventually, the story they create needs to be fact-checked, by verifying the reliability of the data on which the story is based and by ascertaining that all dots have been properly connected.
+A story is made of characters whose actions unfold over time in a specific setting. To tell a story, a journalist, researcher or activist needs to interpret the data they have gathered, identifying and connecting the involved characters, or Actors, with each other and with the events and places in which they act. Eventually, the story they create needs to be fact-checked, by verifying the reliability of the data on which the story is based and by ascertaining that all dots have been properly connected.
 
-Corroborator is a tool that helps journalists and activists in this complicated task, and makes it easier to cope with modern large scale data. It is designed to help analysts create stories characterized by verifiable chronologies of events (Incidents) based on information submitted from a multitude of sources (Bulletins) often involving one or many people (Actors). The analyst assigns confidence/reliability scores for submitted Bulletins, whether a news report from the Internet or a video from a reporter. Corroborator will cluster these scores and present an overall confidence marker helping the analyst determine the validity of an Incident. 
+Corroborator is a tool that helps journalists and activists in this complicated task, making it easier to cope with modern large scale data. It is designed to help analysts create stories characterized by verifiable chronologies of events (Incidents) based on information submitted from a multitude of sources (Bulletins) often involving one or many people (Actors). The analyst assigns confidence/reliability scores to submitted Bulletins, whether a news report from the Internet or a video from a reporter. Corroborator will cluster these scores and present an overall confidence marker helping the analyst determine the validity of an Incident.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Corroborator_scheme_simple.png]]
 
@@ -14,9 +14,9 @@ The Corroborator User Interface (CUI) is composed of 3 sections: Main, Reporting
 
 	* The Main CUI section features the primary interface for manual data entry and retrieval, including search and filtering, and is accessible to all users.
 	* The Reporting section is a collation of statistics and data visualizations.
-	* The Administration section is an interface to the system's back-end features, including the creation of entity data and user management. It can only be accessed by admins and requires specific credentials.
+	* The Administration section is an interface to the system's back-end features, including the creation of entity data and user management. It can only be accessed by administrators and requires specific credentials.
 
-Both the Main and the Reporting sections feature 3 tabs for adding and editing Incidents, Bulletins and Actors and a Search interface.
+Both the Main and the Reporting sections feature 3 tabs for adding and editing '''Incidents''', '''Bulletins''' and '''Actors''', as well as '''Search and Filtering''' functionalities.
 
 The CUI is localized in English, Russian and Arabic. The language can be selected in the right-hand corner of the top bar, next to the links to access the different sections:
 
@@ -497,7 +497,7 @@ To view all entities the facet can be removed by clicking the "X" for the user f
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_of_user_facet.png]]
 
 
-= Administration =
+== Administration ==
 
 Some functionalities of Corroborator, like adding Locations or Sources, can only be accessed through the Administration interface, which is restricted to Administrator users.
 Administrator users can access the Administration interface by clicking the "Administration" link in the top left hand corner of the Corroborator interface, next to "Main" and "Reporting":
@@ -508,9 +508,9 @@ The Administration interface allows administrators to add, remove or update user
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin1.png]]
 
-==Managing entities==
+===Managing entities===
 
-=== Add new location ===
+==== Add new location ====
 
 To add a new location to the current system, select the "Location" link on the left-hand side of the Administration interface.
 
@@ -526,7 +526,7 @@ The Location edit screen will appear and the user can enter the details for the 
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_location.png]]
 
-=== Add new label/source/crime ===
+==== Add new label/source/crime ====
 
 The process for adding labels, sources and crimes is the same as for adding a new location. However, the details and required fields differ. Begin by selecting the appropriate entity from the admin home page.
 
@@ -542,7 +542,7 @@ Fill in the entity details as required, then click "Save" or "Save and add anoth
 
 New entities will be available in the Corroborator interface immediately.
 
-=== View Incident/Bulletin/Actor Revision History ===
+==== View Incident/Bulletin/Actor Revision History ====
 
 All entities edited within the Corroborator system are tracked by version. All versions are available to review and a given entity can be reverted to a previous revision through the admin interface.
 
@@ -559,7 +559,7 @@ From the entity view page, click the "History" button in the top right corner.
 
 To revert to a previous version of an entity, click on that version and then press the "Save" button below to revert to this version of the object.
 
-=== Retrieve deleted Incident/Bulletin/Actor ===
+==== Retrieve deleted Incident/Bulletin/Actor ====
 
 Entities deleted within the Corroborator system can be recovered by Admin users via that entities list page view in the admin panel.
 
@@ -571,13 +571,13 @@ From the entities view page, simply click the "Recover deleted entities" button 
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_retrieval.png]]
 
-==User Management==
+===User Management===
 
 To add users and manage their permissions, go to the "Authentication and Authorization" section in the Administration interface, where you can create new users, manage existing ones and create groups with particular permissions to which you can assign your users.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminAuthentication_Authorization.png]]
 
-===Create a new user===
+====Create a new user====
 
 To create a new user, go to the "Authentication and Authorization" section in the Administration interface and click the "Add" button next to "Users", or else click "Users" and then click the "Add user" button in the right top corner of the Users page.
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin6.png]]
@@ -590,7 +590,7 @@ After you click "Save", the edit page for the new user opens: this is where you 
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminNewUserCreated.png]]
 
-=== Delete users ===
+==== Delete users ====
 
 To delete users, edit their details or assign them permissions, access the Users page by clicking on "Users" in the "Authentication and Authorization" section of the Administration interface.
 
@@ -602,7 +602,7 @@ To delete a user, check the option button next to the relevant user name, then s
 |}
 
 
-=== Manage users ===
+==== Manage users ====
 
 To change a user's password or other details and to assign them permissions such as the possibility of editing particular items in the Corroborator Main Interface or accessing the Administration panel, click the relevant user in the Users page to go to its edit page.
 
@@ -641,7 +641,7 @@ In the user edit form you can also see the "Important dates" for that user, incl
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin16.png]]
 
-===Managing Groups===
+====Managing Groups====
 
 Groups can be a useful feature in Corroborator if you are creating many users and you want a predefined set of permissions you want to grant them. By creating a group and granting it the permissions you need to assign to your batch of users, you can assign your new users to that group and they will automatically get all the permissions of the group.
 
@@ -662,7 +662,7 @@ A prompt will ask you for confirmation: click "Yes, I'm sure" and the group will
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminDeleteGroupPrompt.png]]
 
 
-=Reporting=
+==Reporting==
 
 Corroborator is a powerful tool not only to create stories, but also to visualize them: all data entered in Corroborator can be turned into graphs that can be then used to analyze the incidents and produce reports. This is what the "Reporting" section is for.
 
