@@ -128,12 +128,12 @@ The process for editing a given Incident extends from viewing an Incident. First
 
 When editing or changing an Incident, a version comment is always required. If a user attempts to save an update to an Incident without having entered a "Reason for Update", the view will automatically scroll to the comment section and warn the user.
 
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screen_sot_Expanded_View.png]]
+
 It is also possible to edit a comment in expanded mode, just as when viewing Incidents. The selected Incident will expand to fit the screen displaying the entities in a horizontal layout.
 
-{|style="margin: 0 auto;"
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screen_sot_Expanded_View.png]]
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screenshot_panel_edit_.png]]]
-|}
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screenshot_panel_edit_.png]]]
+
 
 === Bulletins ===
 
