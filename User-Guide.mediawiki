@@ -157,7 +157,7 @@ Each Bulletin contains the following details:
 * '''Assigned to:''' a user in the system
 * '''Score:''' reliability estimate of the Bulletin
 *''' [[User-Guide#Source|Sources]]:''' sources can be chosen from the drop-down menu. They can only be added through the Administration interface
-*''' [[User-Guide#Related_Media|Related Media]]:''' link [[User-Guide#related-media | Media]] to the Bulletin. You can search the Media database for existing media or upload new Media
+*''' [[User-Guide#Related_Media|Related Media]]:''' link [[User-Guide#Related_Media-2 | Media]] to the Bulletin. You can search the Media database for existing media or upload new Media
 * '''Description:''' comprehensive description of the Bulletin
 * '''Related Actors:''' [[User-Guide#Actors|Actors]] who are connected to the Bulletin. Only existing actors can be added. If there is a Actor that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Bulletin. The [[User-Guide#Role|Role]] of the Actor in the Bulletin must be specified. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
 * '''Related Bulletins:''' other [[User-Guide#Bulletins|Bulletins]] which are connected to the specific Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the relevant Bulletin. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
@@ -184,12 +184,11 @@ A new Bulletin can be added by clicking on the "New Bulletin" Button and filling
 
 The Bulletin view panel is as shown below and matches closely that of the Incident view.
 
-Again the Bulletin expanded view is similar to the Incident view, the key difference between Bulletins and Incidents is the ability to associate piece of media data with a given Bulletin. This is discussed further in the section ***[media related]***
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_View_Panel.png]]
 
-{|style="margin: 0 auto;"
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_View_Panel.png]]
-|[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_Expanded_View.png]]
-|}
+Again, the Bulletin expanded view is similar to the Incident view - the key difference between Bulletins and Incidents is the ability to associate pieces of media with a given Bulletin. This is discussed further in the section''' [[User-Guide#Related_Media-2 | on Related Media]] '''.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_Expanded_View.png]]
 
 ==== Edit Bulletin ====
 
