@@ -192,7 +192,7 @@ Again, the Bulletin expanded view is similar to the Incident view - the key diff
 
 ==== Edit Bulletin ====
 
-In the same as with Incidents, the edit mode for Bulletins is entered by clicking the "Edit" button on either the panel or expanded view for a given Bulletin.
+In the same way as with Incidents, the edit mode for Bulletins is entered by clicking the "Edit" button on either the panel or expanded view for a given Bulletin.
 
 In the edit view for a given Bulletin, it is possible to associate, view and play associated media entities as well as to upload them.
 
