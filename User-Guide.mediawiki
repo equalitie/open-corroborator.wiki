@@ -173,7 +173,7 @@ Describes the source of a Bulletin. In every instance a Bulletin's source is rat
 
 =====Related Media=====
 
-Media refers to uploaded and associated files of news reports, documents, images or video. A media file can be uploaded and associated through an individual Actor or Bulletin. Media files can also be batch uploaded to the database following instructions in the '''ETL > File uploads''' section of this guide. Audio/Video files can be played back through the interface. Images, text and PDF documents can be pre-viewed in the browser, provided you have a PDF viewer installed. Office documents can be downloaded and viewed on the computer, provided the relevant software to open the documents is present.
+Media refers to uploaded and associated files of news reports, documents, images or video. A media file can be uploaded and associated through an individual Actor or Bulletin. Audio/Video files can be played back through the interface, provided their format is compatible with [http://flash.flowplayer.org/documentation/installation/formats.html Flowplayer]. Images, text and PDF documents can be pre-viewed in the browser, provided you have a PDF viewer installed. Office documents can be downloaded and viewed on the computer, provided the relevant software to open the documents is present.
 
 <div style="clear:{{{1|both}}};"></div>
 
