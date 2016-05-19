@@ -33,7 +33,7 @@ The Main section of the CUI is subdivided into 3 tabs for adding and editing Inc
 
 Each tab displays all results (whether Incidents, Bulletins, or Actors) for the current search criteria. When the user first logs in, the tab shows the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Incidents currently assigned to the given user. By clicking on the x icon in the facet with the user's name at the top of the right-hand Search bar, you can remove this filter and see all items contained in the system (See [[User-Guide#User_Home_Facet | the section on the user facet]] below.
 
-Each item can be selected by clicking on the option button next to it. By hovering on the "Actions" menu in the orange bar, you can select all items or update, clear or delete the selected items.
+Each item in the lists of Incidents, Bulletins or Actors can be selected by clicking on the option button next to it. By hovering on the "Actions" menu in the orange bar, you can select all items or update, clear or delete the selected items.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain2.png]]
 
