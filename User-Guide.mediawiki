@@ -365,7 +365,7 @@ The user will be prevented from saving a given entity until the comment and stat
 
 Incidents, Bulletins and Actors can be related to other system entities via their respective edit panels.
 
-In the case of Incidents and Bulletins they can be related to themselves, to each other and to Actors via roles. Actor Roles represent the role, such as victim, perpetrator or witness, that an Actor plays in a given Incident or Bulletin.
+In the case of Incidents and Bulletins, they can be related to themselves, to each other and to Actors via roles. Actor Roles represent the role - such as victim, perpetrator or witness - that an Actor plays in a given Incident or Bulletin.
 
 For Actors, it is possible to capture relationships with other actors through a similar mechanism - showing familial, institutional or military relationships - thus building a network of interrelated Actor entities.
 
