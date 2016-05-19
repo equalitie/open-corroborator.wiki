@@ -84,7 +84,7 @@ Every Incident, Bulletin or Actor can be associated to a particular location. Lo
 *Districts
 *Sub-districts
 
-To select a Location, you can either choose from the drop-down menu or begin to type the name of the location in the relevant field. Location data can be edited or added through the''' [[User-Guide#Administration | Administration]] '''interface, where the relevant latitude/longitude can also be specified and lists of locations can be imported. The eventual selection is displayed on a map.
+To select a Location, you can either choose from the drop-down menu or begin to type the name of the location in the relevant field. Location data can be edited or added through the''' [[User-Guide#Administration | Administration]] '''interface with the relevant latitude and longitude. The eventual selection is displayed on a map.
 
 <div style="clear:{{{1|both}}};"></div>
 
