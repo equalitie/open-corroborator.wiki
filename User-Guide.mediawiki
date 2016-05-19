@@ -44,7 +44,7 @@ Within each tab entity, specific search results are displayed along with a facet
 
 An Incident is a short story related to a particular event or series of events.
 
-An Incident is created from (but does not inherit the properties of) one or many Bulletins and has one or many Actors associated with it. The Corroborator User Interface is designed to help the data analyst efficiently traverse a large number of Bulletins and Actors, associating them with an Incident. Confidence scores assigned to associated Bulletins provide a weighted argument on the reliability and trustworthiness of a particular Incident.
+An Incident is created from (but does not inherit the properties of) one or many Bulletins and has one or many Actors associated with it. The Corroborator User Interface is designed to help the data analyst efficiently traverse a large number of [[User-Guide#Bulletins | Bulletins]] and [[User-Guide#Actors | Actors]], associating them with an Incident. Confidence scores assigned to associated Bulletins provide a weighted argument on the reliability and trustworthiness of a particular Incident.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain1.png]]
 
