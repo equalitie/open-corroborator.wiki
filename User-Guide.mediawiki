@@ -72,7 +72,7 @@ Returned Incident search results can be sorted, ascending/descending, in terms o
 * ''' [[User-Guide#Events|Events]]:''' See [[User-Guide#Add_Time_Event|Add Time Event]]
 * ''' [[User-Guide#Location|Locations]]:''' Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
 * ''' [[User-Guide#Status|Status]]'''
-* '''Reason for update:''' a comment about the add/edit operation. This field is required
+* '''Reason for update:''' a [[User-Guide#revision-comments | comment]] about the add/edit operation. This field is required
 
 =====Location=====
 
@@ -126,7 +126,7 @@ By clicking on the "Expand" button, the Incident view will expand to fit the ent
 
 The process for editing a given Incident extends from viewing an Incident. First select an Incident to view from the returned results set. On either the view panel or the expanded view select "Edit". The view mode will change to the edit mode and it will be possible to update or enter details for the given Incident.
 
-When editing or changing an Incident, a version comment is always required. If a user attempts to save an update to an Incident without having entered a "Reason for Update", the view will automatically scroll to the comment section and warn the user.
+When editing or changing an Incident, a [[User-Guide#revision-comments | version comment]] is always required. If a user attempts to save an update to an Incident without having entered a "Reason for Update", the view will automatically scroll to the comment section and warn the user.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screen_sot_Expanded_View.png]]
 
@@ -162,12 +162,12 @@ Each Bulletin contains the following details:
 * '''Description:''' comprehensive description of the Bulletin
 * '''Related Actors:''' [[User-Guide#Actors|Actors]] who are connected to the Bulletin. Only existing actors can be added. If there is a Actor that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Bulletin. The [[User-Guide#Role|Role]] of the Actor in the Bulletin must be specified. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
 * '''Related Bulletins:''' other [[User-Guide#Bulletins|Bulletins]] which are connected to the specific Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the relevant Bulletin. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
-* '''Comment:''' A comment by the user about the bulletin or any related Media/Actors/Bulletins
+*'''Comment:''' A comment by the user about the bulletin or any related Media/Actors/Bulletins
 *''' [[User-Guide#Events|Events]]:''' See [[User-Guide#Add_Time_Event|Add Time Event]]
 *''' [[User-Guide#Location|Locations]]:''' Location information of the bulletin. See [[User-Guide#Add_Location|Add Location]]
 * '''Labels:''' see [[User-Guide#Tags|Tags]]
 *''' [[User-Guide#Status|Status]] '''
-* '''Comment:''' a comment about the add/edit operation. This field is required
+*''' [[User-Guide#revision-comments | Comment]]:''' a comment about the add/edit operation. This field is required
 
 
 =====Source=====
@@ -245,7 +245,7 @@ An actor's profile contains the following information:
 * '''Related Actors:''' [[User-Guide#Actors|Actors]] who are connected to the Actor. Only existing Actors can be  added. If there is an Actor who is related to the specific Actor but does not exist yet, it should be [[User-Guide#Add_an_Actor|added]] and then it can be related to the relevant Actor. The relation between the related Actors must be  specified. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related  Incidents/Bulletins/Actors]]
 * '''Actor Image:''' add an image for the Actor. You can search for an image from the [[User-Guide#Related_Media-2|Media]], or upload a new one
 *''' [[User-Guide#Status|Status]] '''
-* '''Comment:''' a comment about the add/edit operation. This field is required
+*''' [[User-Guide#revision-comments | Comment]]:''' a comment about the add/edit operation. This field is required
 
 
 =====Role=====
