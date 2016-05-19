@@ -402,8 +402,11 @@ Corroborator's search system incorporates two types of search transparently: sim
 
 === Keyword search ===
 
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Faceted_filter_panel.png]]
+
 By entering search terms into the search box in the left of the top bar in the Main and Reporting CUI sections, users can quickly search through all entities to return those that most closely match their search. The default behavior of the search is precise matching. This can be adjusted in a number of ways:
 
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_facet.png]]
 
 ==== Wildcard search ====
 
@@ -471,11 +474,7 @@ By selecting the "Share search with other users" option, the saved search can be
 
 Each Incident, Bulletin and Actor results tab contains a faceted filtering panel allowing the user to further refine and hone their search.
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Faceted_filter_panel.png]]
-
-A facet can be applied by clicking on it.
-
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_facet.png]]
+A facet can be applied by clicking on it in the filtering panel.
 
 Once a facet is applied, it is shown as active at the top of the filter panel.
 
