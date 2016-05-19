@@ -69,9 +69,9 @@ Returned Incident search results can be sorted, ascending/descending, in terms o
 * '''Related Bulletins:''' other [[User-Guide#Bulletins|Bulletins]] which are connected to the Incident. Only existing Bulletins can be added. If there is a Bulletin that is related to the Incident but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the Incident. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
 * '''Related Incidents:''' other [[User-Guide#Incidents|Incidents]] which are connected to the specific Incident. Only existing Incidents can be added. If there is an Incident that is related to the relevant Incident but does not exist yet, it should be [[User-Guide#Add_new_Incident|added]] and then it can be related to the specific Incident. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
 * '''Labels:''' see [[User-Guide#Tags|Tags]]
-* '''[[User-Guide#Events|Events]]:''' See [[User-Guide#Add_Time_Event|Add Time Event]]
-* '''[[User-Guide#Location|Locations]]:''' Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
-* '''[[User-Guide#Status|Status]]'''
+* ''' [[User-Guide#Events|Events]]:''' See [[User-Guide#Add_Time_Event|Add Time Event]]
+* ''' [[User-Guide#Location|Locations]]:''' Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
+* ''' [[User-Guide#Status|Status]]'''
 * '''Reason for update:''' a comment about the add/edit operation. This field is required
 
 =====Location=====
