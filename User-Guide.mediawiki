@@ -132,7 +132,7 @@ When editing or changing an Incident, a version comment is always required. If a
 
 It is also possible to edit a comment in expanded mode, just as when viewing Incidents. The selected Incident will expand to fit the screen displaying the entities in a horizontal layout.
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screenshot_panel_edit_.png]]]
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Screenshot_panel_edit_.png]]
 
 
 === Bulletins ===
