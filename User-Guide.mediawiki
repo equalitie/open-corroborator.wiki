@@ -163,7 +163,7 @@ Each Bulletin contains the following details:
 * '''Related Bulletins:''' other [[User-Guide#Bulletins|Bulletins]] which are connected to the specific Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the relevant Bulletin. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
 * '''Comment:''' A comment by the user about the bulletin or any related Media/Actors/Bulletins
 *''' [[User-Guide#Events|Events]]:''' See [[User-Guide#Add_Time_Event|Add Time Event]]
-*''' [[User-Guide#Location|Locations]]:''' Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
+*''' [[User-Guide#Location|Locations]]:''' Location information of the bulletin. See [[User-Guide#Add_Location|Add Location]]
 * '''Labels:''' see [[User-Guide#Tags|Tags]]
 *''' [[User-Guide#Status|Status]] '''
 * '''Comment:''' a comment about the add/edit operation. This field is required
