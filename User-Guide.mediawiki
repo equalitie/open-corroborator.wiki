@@ -311,7 +311,7 @@ Selected locations will automatically be added to the associated map for a given
 
 Multiple locations may be added for Bulletin and Incident entities, while for Actor location fields only one location may be added for the "Current Location" and "Place of birth" fields, respectively.
 
-To remove a location, simply click the "X" symbol for the location to be removed while in edit mode for the given entity. The changes will come into effect once the entity has been saved.
+To remove a location, simply click the "X" symbol on the relevant facet for the location to be removed while in edit mode for the given entity. The changes will come into effect once the entity has been saved.
 
 
 === Tags ===
