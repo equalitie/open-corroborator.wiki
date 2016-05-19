@@ -92,20 +92,17 @@ To select a Location, you can either choose from the drop-down menu or begin to 
 Events detail a particular action that has occurred as part of a Bulletin or an Incident. Each event requires a time span and a reliability score. The latter is determined by the data analyst. An average of combined reliability scores of events in a given entity is used to determine the overall reliability score of an Incident or Bulletin.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Events.png]]
-<div style="clear:{{{1|both}}};"></div>
 
 =====Status===== 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Status.png]]
 
-Each record of the three main entities in Corroborator is assigned a status. Status can be assigned automatically - on data import - or manualy by a data analyst. Every record that has been manually created or edited, must be assigned a status. Each Incident records and displays a history of assigned Status in the Revisions section. Possible statuses and their explanations include:
+Each record of the three main entities in Corroborator is assigned a status. Status can be assigned automatically - on data import - or manually by a data analyst. Every record that has been manually created or edited must be assigned a status. Each Incident records and displays a history of assigned Status in the Revisions section. Possible statuses and their explanations include:
 
-* Finalized: status given for complete and reviewed content
-* Reviewed: The status when an authorized user reviews the content
-* Updated: The status when the content is edited/updated
-* Human Created: The status when a user adds the content
-* Machine Created: Resulted from Batch import or ETL process
-
-<div style="clear:{{{1|both}}};"></div>
+* '''Finalized:''' status given for complete and reviewed content
+* '''Reviewed:''' The status when an authorized user reviews the content
+* '''Updated:''' The status when the content is edited/updated
+* '''Human Created:''' The status when a user adds the content
+* '''Machine Created:''' Resulted from batch import
 
 
 ====Add new Incident====
