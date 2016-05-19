@@ -510,7 +510,7 @@ For each user, upon login a user facet is applied. This automatically loads the 
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/User_facet_applied.png]]
 
-To view all entities the facet can be removed by clicking the "X" for the user facet.
+To view all entities, the filter can be removed by clicking the "X" for the user facet.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_of_user_facet.png]]
 
