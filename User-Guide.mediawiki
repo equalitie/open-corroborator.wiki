@@ -353,7 +353,7 @@ The user will be prevented from saving a given entity until the comment and stat
 
 === Associated related Entities ===
 
-==== Related Incidents/Bulletins/Actors ====
+==== Related Incidents / Bulletins / Actors ====
 
 Incidents, Bulletins and Actors can be related to other system entities via their respective edit panels.
 
