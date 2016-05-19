@@ -31,7 +31,7 @@ The Main section of the CUI is subdivided into 3 tabs for adding and editing Inc
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain1.png]]
 
-Each tab displays all results (whether Incidents, Bulletins, or Actors) for the current search criteria. When the user first logs in, the tab shows the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Incidents currently assigned to the given user. By clicking on the x icon in the facet with the user's name at the top of the right-hand Search bar, you can remove this filter and see all items contained in the system.
+Each tab displays all results (whether Incidents, Bulletins, or Actors) for the current search criteria. When the user first logs in, the tab shows the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Incidents currently assigned to the given user. By clicking on the x icon in the facet with the user's name at the top of the right-hand Search bar, you can remove this filter and see all items contained in the system (See [[User-Guide#User_Home_Facet | the section on the user facet]] below.
 
 Each item can be selected by clicking on the option button next to it. By hovering on the "Actions" menu in the orange bar, you can select all items or update, clear or delete the selected items.
 
@@ -62,15 +62,15 @@ Returned Incident search results can be sorted, ascending/descending, in terms o
 *Title: the title of the Incident. This field is required
 *Assigned to: a user in the system
 *Reliability Score: an estimate of the Incident's reliability
-*Crime: the offense(s) which the Incident is about. See [[Corroborator_Guide#Tags|Tags]]
+*Crime: the offense(s) which the Incident is about. See [[User-Guide#Tags|Tags]]
 *Description: comprehensive description of the Incident
-*Related Actors: [[Corroborator_Guide#Actors|Actors]] who are connected to  the Incident. Only existing Actors can be added. If there is an Actor that is related to the Incident but does not exist yet, it should be [[Corroborator_Guide#Add_new_Actor|added]] and then it can be related to the Incident. The [[Corroborator_Guide#Role|Role]] of the Actor in the Incident must be specified. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
-*Related Bulletins: other [[Corroborator_Guide#Bulletins|Bulletins]] which are connected to the Incident. Only existing Bulletins can be added. If there is a Bulletin that is related to the Incident but does not exist yet, it should be [[Corroborator_Guide#Add_new_Bulletin|added]] and then it can be related to the Incident. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
-*Related Incidents: other [[Corroborator_Guide#Incidents|Incidents]] which are connected to the specific Incident. Only existing Incidents can be added. If there is an Incident that is related to the relevant Incident but does not exist yet, it should be [[Corroborator_Guide#Add_new_Incident|added]] and then it can be related to the specific Incident. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
-*Labels: see [[Corroborator_Guide#Tags|Tags]]
-*[[Corroborator_Guide#Events|Events]]: See [[Corroborator_Guide#Add_Time_Event|Add Time Event]]
-*[[Corroborator_Guide#Location|Locations]]: Location information of the incident. See [[Corroborator_Guide#Add_Location|Add Location]]
-*[[Corroborator_Guide#Status|Status]]
+*Related Actors: [[User-Guide#Actors|Actors]] who are connected to  the Incident. Only existing Actors can be added. If there is an Actor that is related to the Incident but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Incident. The [[User-Guide#Role|Role]] of the Actor in the Incident must be specified. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Related Bulletins: other [[User-Guide#Bulletins|Bulletins]] which are connected to the Incident. Only existing Bulletins can be added. If there is a Bulletin that is related to the Incident but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the Incident. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Related Incidents: other [[User-Guide#Incidents|Incidents]] which are connected to the specific Incident. Only existing Incidents can be added. If there is an Incident that is related to the relevant Incident but does not exist yet, it should be [[User-Guide#Add_new_Incident|added]] and then it can be related to the specific Incident. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Labels: see [[User-Guide#Tags|Tags]]
+*[[User-Guide#Events|Events]]: See [[User-Guide#Add_Time_Event|Add Time Event]]
+*[[User-Guide#Location|Locations]]: Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
+*[[User-Guide#Status|Status]]
 *Reason for update: a comment about the add/edit operation. This field is required
 
 =====Location=====
@@ -106,7 +106,7 @@ Each record of the three main entities in Corroborator is assigned a status. Sta
 
 ====Add new Incident====
 
-A new Incident can be added by clicking on the "New Incident" button and fill the form with the information in hand. Some fields are required, such as the "Title" and the "Reason for Update". When adding an Incident for the first time, the [[Corroborator_Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Incident to the database.
+A new Incident can be added by clicking on the "New Incident" button and fill the form with the information in hand. Some fields are required, such as the "Title" and the "Reason for Update". When adding an Incident for the first time, the [[User-Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Incident to the database.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain6.png]]
 
@@ -157,16 +157,16 @@ Each Bulletin contains the following details:
 *Title: the title of the Bulletin. This field is required
 *Assigned to: a user in the system
 *Score: reliability estimate of the Bulletin
-*[[Corroborator_Guide#Source|Sources]]: sources can be chosen from the drop-down menu. They can only be added through the Administration interface
-*[[Corroborator_Guide#Related_Media|Related Media]]: link [[Corroborator_Guide#Media|Media]] to the Bulletin. You can search the [[Corroborator_Guide#Media|Media]] database for existing media or upload new [[Corroborator_Guide#Media|Media]]
+*[[User-Guide#Source|Sources]]: sources can be chosen from the drop-down menu. They can only be added through the Administration interface
+*[[User-Guide#Related_Media|Related Media]]: link [[User-Guide#Media|Media]] to the Bulletin. You can search the [[User-Guide#Media|Media]] database for existing media or upload new [[User-Guide#Media|Media]]
 *Description: comprehensive description of the Bulletin
-*Related Actors: [[Corroborator_Guide#Actors|Actors]] who are connected to the Bulletin. Only existing actors can be added. If there is a Actor that is related to the Bulletin but does not exist yet, it should be [[Corroborator_Guide#Add_new_Actor|added]] and then it can be related to the Bulletin. The [[Corroborator_Guide#Role|Role]] of the Actor in the Bulletin must be specified. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
-*Related Bulletins: other [[Corroborator_Guide#Bulletins|Bulletins]] which are connected to the specific Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but does not exist yet, it should be [[Corroborator_Guide#Add_new_Bulletin|added]] and then it can be related to the relevant Bulletin. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Related Actors: [[User-Guide#Actors|Actors]] who are connected to the Bulletin. Only existing actors can be added. If there is a Actor that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Bulletin. The [[User-Guide#Role|Role]] of the Actor in the Bulletin must be specified. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+*Related Bulletins: other [[User-Guide#Bulletins|Bulletins]] which are connected to the specific Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the relevant Bulletin. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
 *Comment: A comment by the user about the bulletin or any related Media/Actors/Bulletins
-*[[Corroborator_Guide#Events|Events]]: See [[Corroborator_Guide#Add_Time_Event|Add Time Event]]
-*[[Corroborator_Guide#Location|Locations]]: Location information of the incident. See [[Corroborator_Guide#Add_Location|Add Location]]
-*Labels: see [[Corroborator_Guide#Tags|Tags]]
-*[[Corroborator_Guide#Status|Status]]
+*[[User-Guide#Events|Events]]: See [[User-Guide#Add_Time_Event|Add Time Event]]
+*[[User-Guide#Location|Locations]]: Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
+*Labels: see [[User-Guide#Tags|Tags]]
+*[[User-Guide#Status|Status]]
 *Comment: a comment about the add/edit operation. This field is required
 
 =====Source=====
@@ -181,7 +181,7 @@ Media refers to uploaded and associated files of news reports, documents, images
 
 ====Add new Bulletin====
 
-A new Bulletin can be added by clicking on the "New Bulletin" Button and filling the form with the information about the Bulletin. Some fields are required, such as the "Title" and the "Comment". When adding the Bulletin for the first time, the [[Corroborator_Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Bulletin to the database.
+A new Bulletin can be added by clicking on the "New Bulletin" Button and filling the form with the information about the Bulletin. Some fields are required, such as the "Title" and the "Comment". When adding the Bulletin for the first time, the [[User-Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Bulletin to the database.
 
 ==== View Bulletin ====
 
@@ -231,17 +231,17 @@ An actor's profile contains the following information:
 *Age: Child or Adult
 *Civilian or non-civilian
 *Date of birth
-*Place of birth: the Actor's place of birth can be selected from a drop-down menu. Locations can be added through the Administration interface: see [[Corroborator_Guide#Add_Location|Add Location]]
-*Current [[Corroborator_Guide#Location|Location]]: see [[Corroborator_Guide#Add_Location|Add Location]]
+*Place of birth: the Actor's place of birth can be selected from a drop-down menu. Locations can be added through the Administration interface: see [[User-Guide#Add_Location|Add Location]]
+*Current [[User-Guide#Location|Location]]: see [[User-Guide#Add_Location|Add Location]]
 *Occupation
 *Position/rank
 *Ethnicity
 *Nationality
 *Religion
 *Spoken dialects
-*Related Actors: [[Corroborator_Guide#Actors|Actors]] who are connected to the Actor. Only existing Actors can be  added. If there is an Actor who is related to the specific Actor but does not exist yet, it should be [[Corroborator_Guide#Add_an_Actor|added]] and then it can be related to the relevant Actor. The relation between the related Actors must be  specified. See [[Corroborator_Guide#Related_Incidents.2FBulletins.2FActors|Related  Incidents/Bulletins/Actors]]
-*Actor Image: add an image for the Actor. You can search for an image from the [[Corroborator_Guide#Media|Media]], or upload a new one
-*[[Corroborator_Guide#Status|Status]]
+*Related Actors: [[User-Guide#Actors|Actors]] who are connected to the Actor. Only existing Actors can be  added. If there is an Actor who is related to the specific Actor but does not exist yet, it should be [[User-Guide#Add_an_Actor|added]] and then it can be related to the relevant Actor. The relation between the related Actors must be  specified. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related  Incidents/Bulletins/Actors]]
+*Actor Image: add an image for the Actor. You can search for an image from the [[User-Guide#Media|Media]], or upload a new one
+*[[User-Guide#Status|Status]]
 *Comment: a comment about the add/edit operation. This field is required
 
 =====Role=====
@@ -264,7 +264,7 @@ A relationship is used to relate an Actor to other Actors. Current relationships
 
 ====Add new Actor====
 
-A new Actor can be added by clicking on the "New Actor" button and filling the form with the Actor's details. Some fields are required, such as the "Name" and the "Comment". When adding the Actor for the first time, the [[Corroborator_Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Actor to the database.
+A new Actor can be added by clicking on the "New Actor" button and filling the form with the Actor's details. Some fields are required, such as the "Name" and the "Comment". When adding the Actor for the first time, the [[User-Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Actor to the database.
 
 ==== View Actor ====
 
