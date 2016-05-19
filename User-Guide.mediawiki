@@ -75,14 +75,16 @@ Returned Incident search results can be sorted, ascending/descending, in terms o
 * '''Reason for update:''' a comment about the add/edit operation. This field is required
 
 =====Location=====
+
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/View_location.png]]
 
 Every Incident, Bulletin or Actor can be associated to a particular location. Locations are broken down into hierarchical geographic categories including:
+
 *Governates
 *Districts
 *Sub-districts
 
-To select a Location, you can either choose from the drop-down menu or begin to type the name of the location in the relevant field. Location data can be edited or added through the '''Administration''' interface, where the relevant latitude/longitude can also be specified and lists of locations can be imported. The eventual selection is displayed on a map.
+To select a Location, you can either choose from the drop-down menu or begin to type the name of the location in the relevant field. Location data can be edited or added through the''' [[User-Guide#Administration | Administration]] '''interface, where the relevant latitude/longitude can also be specified and lists of locations can be imported. The eventual selection is displayed on a map.
 
 <div style="clear:{{{1|both}}};"></div>
 
