@@ -320,10 +320,9 @@ To remove a location, simply click the "X" symbol on the relevant facet for the 
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Crimes_auto-suggest.png]]
 
-For Incident and Bulletin entities, it is possible to tag an instance of the given entity with specific crime, source and label information. This information can be used as part of the faceted filtering discussed in section [facet-filter]. Each of these labels can be selected from the associated auto-suggest boxes for a given field:
+For Incident and Bulletin entities, it is possible to tag an instance of the given entity with specific crime, source and label information. This information can be used as part of the faceted filtering discussed in the section on [[User-Guide#Filters | Filters]]. Each of these labels can be selected from the associated auto-suggest boxes for a given field:
 
 To remove an associated tag, simply click the "X" on the tag to be removed. Changes will come into effect once the entity is saved.
-<div style="clear:{{{1|both}}};"></div>
 
 
 === Events ===
