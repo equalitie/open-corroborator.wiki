@@ -390,7 +390,8 @@ As well as relating media from already stored media, new media may be uploaded w
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Upload_dialog.png]]
 
-In this case, the user sets the File Label and selects the piece of media to be uploaded. Once "Upload Media" is clicked, the piece of media is automatically uploaded to the remote server and additionally it is related to the currently edited entity.
+To upload new media, you just need to set the File Label and select the piece of media to be uploaded from your computer. Once "Upload Media" is clicked, the piece of media is automatically uploaded to the remote server and, additionally, it is related to the currently edited entity.
+
 The media will also be available for search and relation to other entities.
 
 
