@@ -8,6 +8,7 @@ Corroborator is a tool that helps journalists and activists in this complicated 
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Corroborator_scheme_simple.png]]
 
+
 =How to use Corroborator=
 
 The Corroborator User Interface (CUI) is composed of 3 sections: '''Main''', '''Reporting''', and '''Administration'''.
