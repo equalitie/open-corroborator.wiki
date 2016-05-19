@@ -60,19 +60,19 @@ Returned Incident search results can be sorted, ascending/descending, in terms o
 
 ====Information about Incidents====
 
-*Title: the title of the Incident. This field is required
-*Assigned to: a user in the system
-*Reliability Score: an estimate of the Incident's reliability
-*Crime: the offense(s) which the Incident is about. See [[User-Guide#Tags|Tags]]
-*Description: comprehensive description of the Incident
-*Related Actors: [[User-Guide#Actors|Actors]] who are connected to  the Incident. Only existing Actors can be added. If there is an Actor that is related to the Incident but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Incident. The [[User-Guide#Role|Role]] of the Actor in the Incident must be specified. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
-*Related Bulletins: other [[User-Guide#Bulletins|Bulletins]] which are connected to the Incident. Only existing Bulletins can be added. If there is a Bulletin that is related to the Incident but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the Incident. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
-*Related Incidents: other [[User-Guide#Incidents|Incidents]] which are connected to the specific Incident. Only existing Incidents can be added. If there is an Incident that is related to the relevant Incident but does not exist yet, it should be [[User-Guide#Add_new_Incident|added]] and then it can be related to the specific Incident. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
-*Labels: see [[User-Guide#Tags|Tags]]
-*[[User-Guide#Events|Events]]: See [[User-Guide#Add_Time_Event|Add Time Event]]
-*[[User-Guide#Location|Locations]]: Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
-*[[User-Guide#Status|Status]]
-*Reason for update: a comment about the add/edit operation. This field is required
+* '''Title:''' the title of the Incident. This field is required
+* '''Assigned to:''' a user in the system
+* '''Reliability Score:''' an estimate of the Incident's reliability
+* '''Crime:''' the offense(s) which the Incident is about. See [[User-Guide#Tags|Tags]]
+* '''Description:''' comprehensive description of the Incident
+* '''Related Actors:''' [[User-Guide#Actors|Actors]] who are connected to  the Incident. Only existing Actors can be added. If there is an Actor that is related to the Incident but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Incident. The [[User-Guide#Role|Role]] of the Actor in the Incident must be specified. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+* '''Related Bulletins:''' other [[User-Guide#Bulletins|Bulletins]] which are connected to the Incident. Only existing Bulletins can be added. If there is a Bulletin that is related to the Incident but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the Incident. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+* '''Related Incidents:''' other [[User-Guide#Incidents|Incidents]] which are connected to the specific Incident. Only existing Incidents can be added. If there is an Incident that is related to the relevant Incident but does not exist yet, it should be [[User-Guide#Add_new_Incident|added]] and then it can be related to the specific Incident. See [[User-Guide#Related_Incidents.2FBulletins.2FActors|Related Incidents/Bulletins/Actors]]
+* '''Labels:''' see [[User-Guide#Tags|Tags]]
+* '''[[User-Guide#Events|Events]]:''' See [[User-Guide#Add_Time_Event|Add Time Event]]
+* '''[[User-Guide#Location|Locations]]:''' Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
+* '''[[User-Guide#Status|Status]]'''
+* '''Reason for update:''' a comment about the add/edit operation. This field is required
 
 =====Location=====
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/View_location.png]]
