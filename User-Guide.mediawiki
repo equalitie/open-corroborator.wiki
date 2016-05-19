@@ -153,20 +153,20 @@ The Bulletin equally supports two forms of view: panel and expanded. These behav
 
 Each Bulletin contains the following details:
 
-*Title: the title of the Bulletin. This field is required
-*Assigned to: a user in the system
-*Score: reliability estimate of the Bulletin
-*[[User-Guide#Source|Sources]]: sources can be chosen from the drop-down menu. They can only be added through the Administration interface
-*[[User-Guide#Related_Media|Related Media]]: link [[User-Guide#Media|Media]] to the Bulletin. You can search the [[User-Guide#Media|Media]] database for existing media or upload new [[User-Guide#Media|Media]]
-*Description: comprehensive description of the Bulletin
-*Related Actors: [[User-Guide#Actors|Actors]] who are connected to the Bulletin. Only existing actors can be added. If there is a Actor that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Bulletin. The [[User-Guide#Role|Role]] of the Actor in the Bulletin must be specified. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
-*Related Bulletins: other [[User-Guide#Bulletins|Bulletins]] which are connected to the specific Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the relevant Bulletin. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
-*Comment: A comment by the user about the bulletin or any related Media/Actors/Bulletins
-*[[User-Guide#Events|Events]]: See [[User-Guide#Add_Time_Event|Add Time Event]]
-*[[User-Guide#Location|Locations]]: Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
-*Labels: see [[User-Guide#Tags|Tags]]
-*[[User-Guide#Status|Status]]
-*Comment: a comment about the add/edit operation. This field is required
+* '''Title:''' the title of the Bulletin. This field is required
+* '''Assigned to:''' a user in the system
+* '''Score:''' reliability estimate of the Bulletin
+*''' [[User-Guide#Source|Sources]]:''' sources can be chosen from the drop-down menu. They can only be added through the Administration interface
+*''' [[User-Guide#Related_Media|Related Media]]:''' link [[User-Guide#Media|Media]] to the Bulletin. You can search the [[User-Guide#Media|Media]] database for existing media or upload new [[User-Guide#Media|Media]]
+* '''Description:''' comprehensive description of the Bulletin
+* '''Related Actors:''' [[User-Guide#Actors|Actors]] who are connected to the Bulletin. Only existing actors can be added. If there is a Actor that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Actor|added]] and then it can be related to the Bulletin. The [[User-Guide#Role|Role]] of the Actor in the Bulletin must be specified. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
+* '''Related Bulletins:''' other [[User-Guide#Bulletins|Bulletins]] which are connected to the specific Bulletin. Only existing Bulletins can be added. If there is a Bulletin that is related to the Bulletin but does not exist yet, it should be [[User-Guide#Add_new_Bulletin|added]] and then it can be related to the relevant Bulletin. See [[User-Guide#Related_Incidents__Bulletins__Actors|Related Incidents/Bulletins/Actors]]
+* '''Comment:''' A comment by the user about the bulletin or any related Media/Actors/Bulletins
+*''' [[User-Guide#Events|Events]]:''' See [[User-Guide#Add_Time_Event|Add Time Event]]
+*''' [[User-Guide#Location|Locations]]:''' Location information of the incident. See [[User-Guide#Add_Location|Add Location]]
+* '''Labels:''' see [[User-Guide#Tags|Tags]]
+*''' [[User-Guide#Status|Status]] '''
+* '''Comment:''' a comment about the add/edit operation. This field is required
 
 =====Source=====
 Describes the source of a Bulletin. In every instance a Bulletin's source is rated for its reliability, creating a global average. Sources can be selected from the drop-down menu and can only be added through the Administration interface.
