@@ -113,9 +113,9 @@ A new Incident can be added by clicking on the "New Incident" button and fill th
 
 ====View Incident====
 
-The full details for a given incident can be viewed in two forms, panel and expanded view. To view an Incident simply click on the desired incident and it will automatically open in a dual panel view on the right hand side of the screen. While an Incident is opened in panel view, it is also possible to scroll, sort and select other Incidents from the results list. As shown below, the Incident's details are present in a vertical column format when in panel view.
+The full details for a given incident can be viewed in two forms: panel and expanded view. To view an Incident, simply click on the desired incident in the entities list and it will automatically open in a dual panel view on the right-hand side of the screen. While an Incident is opened in panel view, it is also possible to scroll, sort and select other Incidents from the results list. As shown below, the details of the Incident are presented in a vertical column format when in panel view.
 
-By clicking on the "Expand" button, the Incident view will expand to fit the entire screen allowing to see all details in a horizontal layout, showing different sections of the Incident side by side.
+By clicking on the "Expand" button, the Incident view will expand to fit the entire screen, allowing to see all details in a horizontal layout, showing different sections of the Incident side by side.
 
 {|style="margin: 0 auto;"
 |[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_main_-screenshot_panel_view-_.png]]
