@@ -333,7 +333,7 @@ To add a specific chronological event for either an Incident or Bulletin entity,
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Add_event_template.png]]
 
-An event consists of a description, a comment, a confidence score and two date-time fields. The date time fields capture the window of time within which a given event took place.
+An event consists of a description, a comment, a confidence score and two date-time fields. The date-time fields capture the window of time within which a given event took place.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Filled_in_Event.png]]
 
