@@ -13,11 +13,11 @@ Corroborator is a tool that helps journalists and activists in this complicated 
 
 The Corroborator User Interface (CUI) is composed of 3 sections: '''Main''', '''Reporting''', and '''Administration'''.
 
-* The Main CUI section features the primary interface for manual data entry and retrieval, including search and filtering, and is accessible to all users.
+* The '''Main''' CUI section features the primary interface for manual data entry and retrieval, including search and filtering, and is accessible to all users.
 
-* The Reporting section is a collation of statistics and data visualizations.
+* The '''Reporting''' section is a collation of statistics and data visualizations.
 
-* The Administration section is an interface to the system's back-end features, including the creation of entity data and user management. It can only be accessed by administrators and requires specific credentials.
+* The '''Administration''' section is an interface to the system's back-end features, including the creation of entity data and user management. It can only be accessed by administrators and requires specific credentials.
 
 Both the Main and the Reporting sections feature 3 tabs for adding and editing '''Incidents''', '''Bulletins''' and '''Actors''', as well as '''Search and Filtering''' functionalities.
 
