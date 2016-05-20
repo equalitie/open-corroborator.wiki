@@ -465,7 +465,7 @@ Searches can be grouped based on AND OR boolean functions as follows:
 
 The rules of algebraic parentheses are respected.
 
-Search is conducted on all fields for each entity tab. The search collects all fields into a single searchable text field. Exact searching can be performed via the filters in the right-hand box of the CUI.
+Search is conducted on all fields for each entity tab. The search collects all fields into a single searchable text field. Exact searching can be performed via the [[User-Guide#filters | filters] in the right-hand box of the CUI.
 
 
 === Saved Search ===
