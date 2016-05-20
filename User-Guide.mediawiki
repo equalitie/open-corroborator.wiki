@@ -629,7 +629,7 @@ After you click "Save", the edit page for the new user opens: this is where you 
 
 To delete users, access the Users page by clicking on "Users" in the "Authentication and Authorization" section of the Administration interface.
 
-To delete a user, check the option button next to the relevant user name, then select "Delete selected users" in the "Action" drop-down menu and click the "Go" button". A prompt will ask you for confirmation: click "Yes, I'm sure" to confirm that you want to delete that user.
+To delete a user, check the option button next to the relevant user name, then select "Delete selected users" in the "Action" drop-down menu and click the "Go" button. A prompt will ask you for confirmation: click "Yes, I'm sure" to confirm that you want to delete that user.
 
 {|style="margin: 0 auto;"
 |[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin9.png]]
