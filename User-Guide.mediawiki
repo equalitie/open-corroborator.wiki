@@ -641,7 +641,7 @@ To delete a user, check the option button next to the relevant user name, then s
 
 To change a user's password or other details and to assign them permissions such as the possibility of editing particular items in the Corroborator Main Interface or accessing the Administration panel, click the relevant user in the Users page to go to its edit page.
 
-To change the user's password, click the link in the "Password" section as illustrated in the picture. In the "Change password" form that will open, enter a strong password twice and then click the "Change password" button.
+To change the user's password, click the link in the "Password" section as illustrated in the picture below. In the "Change password" form that will open, enter a strong password twice and then click the "Change password" button.
 
 {|style="margin: 0 auto;"
 |[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin12.png]]
@@ -658,11 +658,11 @@ You can choose between three pre-set options:
 
 * '''Active:''' Designates whether this user should be treated as active. You can choose to unselect this instead of deleting an account.
 * '''Staff status:''' Designates whether the user can access the Administration interface.
-* '''Superuser status:''' Assigns all permissions to the selected user without explicitly granting them one by one.
+* '''Superuser status:''' Assigns all permissions to the selected user without having to explicitly grant them one by one.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserPermissions1.png]]
 
-In addition, you can include the user in one or more groups, giving them all the permissions granted to these groups (see [[User-Guide#managing-groups | below]]). In the "Groups" section of the "Authentication and Authorization" User edit form, select the relevant group(s) in the "Available groups" window and click the right arrow to move the relevant group(s) to the "Chosen groups" window.
+In addition, you can include the user in one or more groups, giving them all the permissions granted to these groups (to learn more about groups, see [[User-Guide#managing-groups | below]]). In the "Groups" section of the User edit form, select the relevant group(s) in the "Available groups" window and click the right arrow to move the relevant group(s) to the "Chosen groups" window.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUser_Groups.png]]
 
