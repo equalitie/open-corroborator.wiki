@@ -687,11 +687,11 @@ A prompt will ask you for confirmation: click "Yes, I'm sure" and the group will
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminDeleteGroupPrompt.png]]
 
 
-==Reporting==
+== Reporting ==
 
 Corroborator is a powerful tool not only to create stories, but also to visualize them: all data entered in Corroborator can be turned into graphs that can be then used to analyze the incidents and produce reports. This is what the "Reporting" section is for.
 
-To produce graphs on the data you have gathered and connected in Corroborator, go to the "Reporting" section by clicking on "Reporting" on the right-hand side of the top bar.
+To produce graphs on the data you have gathered and interrelated in Corroborator, go to the "Reporting" section by clicking on "Reporting" on the right-hand side of the top bar.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting8.png]]
 
@@ -732,7 +732,7 @@ Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, S
 
 ===Reporting Users===
 
-Users can be viewed by Total login time by User, User Login time Per Day, Average updates per hour of login, User's Assigned items Per Status, Total deleted items, Total created items, Total edited items, and Deleted items, created items, and edited items in time (daily).
+Users can be viewed by Total login time by User, User Login time per day, Average updates per hour of login, User's Assigned items per Status, Total deleted items, Total created items, Total edited items, and Deleted items, created items, and edited items in time (daily).
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingUsers.png]]
 
