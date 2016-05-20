@@ -32,7 +32,7 @@ The '''Main''' section of the CUI is subdivided into 3 tabs for adding and editi
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain1.png]]
 
-Each tab displays all results (whether Incidents, Bulletins, or Actors) for the current [[User-Guide#Search__Filters | search]] criteria. When the user first logs in, the tab shows the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Incidents currently assigned to the given user. By clicking on the x icon in the facet with the user's name at the top of the right-hand Search bar, you can remove this filter and see all items contained in the system (See [[User-Guide#User_Home_Facet | the section on the user facet]] below.
+Each tab displays all results (whether Incidents, Bulletins, or Actors) for the current [[User-Guide#Search__Filters | search]] criteria. When the user first logs in, the tab shows the results for the entire datastore filtered by the user's name. This will reduce the returned results to those Incidents currently assigned to the given user. By clicking on the "X" icon in the facet with the user's name at the top of the right-hand Search bar, you can remove this filter and see all items contained in the system (See [[User-Guide#User_Home_Facet | the section on the user facet]] below.
 
 Each item in the lists of Incidents, Bulletins or Actors can be selected by clicking on the option button next to it. By hovering over the "Actions" menu in the right-hand side of the orange bar, a drop-down menu will appear where you can select all items or update, clear or delete the selected items.
 
@@ -107,7 +107,11 @@ Each record of the three main entities in Corroborator is assigned a status. Sta
 
 ====Add new Incident====
 
-A new Incident can be added by clicking on the "New Incident" button and fill the form with the information in hand. Some fields are required, such as the "Title" and the "Reason for Update". When adding an Incident for the first time, the [[User-Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Incident to the database.
+A new Incident can be added by clicking on the "New Incident" button above the search box and fill the form with the information in hand.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMainNewIncident.png]]
+
+Some fields are required, such as the "Title" and the "Reason for Update". When adding an Incident for the first time, the [[User-Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Incident to the database.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMain6.png]]
 
