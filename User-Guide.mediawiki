@@ -198,7 +198,7 @@ The Bulletin view panel is as shown below and matches closely that of the Incide
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_View_Panel.png]]
 
-Again, the Bulletin expanded view is similar to the Incident view - the key difference between Bulletins and Incidents is the ability to associate pieces of media with a given Bulletin. This is discussed further in the section on''' [[User-Guide#Related_Media-2 | Related Media]]'''.
+Again, the Bulletin expanded view is similar to the Incident view - the key difference between Bulletins and Incidents is the ability to associate pieces of media with a given Bulletin. This is discussed further in the section on [[User-Guide#Related_Media-2 | Related Media]].
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Bulletin_Expanded_View.png]]
 
@@ -277,7 +277,11 @@ A relationship is used to relate an Actor to other Actors. Current relationships
 
 ====Add new Actor====
 
-A new Actor can be added by clicking on the "New Actor" button and filling the form with the Actor's details. Some fields are required, such as the "Name" and the "Comment". When adding the Actor for the first time, the [[User-Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Actor to the database.
+A new Actor can be added by clicking on the "New Actor" button and filling the form with the Actor's details.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorMainNewActor.png]]
+
+Some fields are required, such as the "Name" and the "Comment". When adding the Actor for the first time, the [[User-Guide#Status|Status]] will be automatically "Human Created". The "Save" Button will add the Actor to the database.
 
 
 ==== View Actor ====
