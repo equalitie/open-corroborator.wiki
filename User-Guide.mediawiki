@@ -646,4 +646,98 @@ In this page you can also manage the user's permissions.
 You can choose between three pre-set options:
 
 * '''Active:''' Designates whether this user should be treated as active. You can choose to unselect this instead of deleting an account.
-* '''Staff status:''' Designates whether the user 
+* '''Staff status:''' Designates whether the user can access the Administration interface.
+* '''Superuser status:''' Assigns all permissions to the selected user without explicitly granting them one by one.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserPermissions1.png]]
+
+In addition, you can include the user in one or more groups, giving them all the permissions granted to these groups (see [[User-Guide#managing-groups | below]]). In the "Groups" section of the "Authentication and Authorization" User edit form, select the relevant group(s) in the "Available groups" window and click the right arrow to move the relevant group(s) to the "Chosen groups" window.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUser_Groups.png]]
+
+You can also select the user's permissions one by one in the "User permissions" form. As with groups, you can select the desired permissions in the "Available user permissions" window and move them to the "Chosen user permissions" box through the right arrow to assign them to the user.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserPermissions2.png]]
+
+When you're satisfied with your user's profile and permissions, click the "Save" button: your changes will come into effect immediately.
+
+In the user edit form you can also see the "Important dates" for that user, including the last time the user logged in and the date when the user was created. In the left bottom corner, you will also find a "Delete" button, as another way of [[User-Guide#deleting-users | deleting a user]].
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin16.png]]
+
+
+====Managing Groups====
+
+Groups can be a useful feature in Corroborator if you are creating many users and need a predefined set of permissions you want to assign to them. By creating a group and granting it the permissions you need to assign to your batch of users, you can include your new users in that group and they will automatically get all the permissions of the group.
+
+To create a new group, you can click the "Add" button next to "Groups" in the "Authentication and Authorization" section of your Administration panel, or you can click on "Groups" in the "Authentication and Authorization" section and then click on the "Add group" button in the top right corner of the Groups management page.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminGroups.png]]
+
+In the "Add group" window, enter the name of your new group and grant it the needed permissions by selecting them and moving them with the right arrow button from the "Available permissions" to the "Chosen permissions" box. Click the "Save" button and your new group will be created.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminAddGroup.png]]
+
+In the Groups administration window, you can click on one group to edit it and change its permissions. To delete a group, check the option button next to it, then select "Delete selected groups" from the "Action" drop-down menu and click the "Go" button.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminDeleteGroup.png]]
+
+A prompt will ask you for confirmation: click "Yes, I'm sure" and the group will be deleted.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminDeleteGroupPrompt.png]]
+
+
+== Reporting ==
+
+Corroborator is a powerful tool not only to create stories, but also to visualize them: all data entered in Corroborator can be turned into graphs that can be then used to analyze the incidents and produce reports. This is what the "Reporting" section is for.
+
+To produce graphs on the data you have gathered and interrelated in Corroborator, go to the "Reporting" section by clicking on "Reporting" on the right-hand side of the top bar.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting8.png]]
+
+The "Reporting" section graphically displays incidents, bulletins, actors and users according to parameters in a drop-down menu.
+When an item is selected, a graph will appear in the main window.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting9.png]]
+
+By hovering over each section of the graphs, more details will appear in a pop-up window.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting5.png]]
+
+As in the "Main" section, a filter can be applied to data visualization too. See [[User-Guide#Filters | "Filters"]] above.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingFilter.png]]
+
+
+===Reporting Incidents===
+
+Incidents can be viewed by Status, Labels, Crimes, Location, Incidents over time, and Confidence Score.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingIncidents.png]]
+
+
+===Reporting Bulletins===
+
+Bulletins can be viewed by Status, Labels, Sources, Type, Location, Bulletins over time, Confidence Score and Number of Sources.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingBulletins.png]]
+
+
+===Reporting Actors===
+
+Actors can be viewed by Age, Sex, Location, Actor Role, Civilian/Non-Civilian, Status and Actors over Time
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingActors.png]]
+
+
+===Reporting Users===
+
+Users can be viewed by Total login time by User, User Login time per day, Average updates per hour of login, User's Assigned items per Status, Total deleted items, Total created items, Total edited items, and Deleted items, created items, and edited items in time (daily).
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReportingUsers.png]]
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting7.png]]
+
+In the Deleted items, created items, and edited items in time (daily) category, an additional drop-down menu will appear with specific user names included.
+
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorReporting10.png]]
