@@ -613,14 +613,14 @@ To add users and manage their permissions, go to the "Authentication and Authori
 
 ====Creating a new user====
 
-To create a new user, go to the "Authentication and Authorization" section in the Administration interface and click the "Add" button next to "Users", or else click "Users" and then click the "Add user" button in the right top corner of the Users page.
+To create a new user, go to the "Authentication and Authorization" section in the Administration interface and click the "Add" button next to "Users", or else click "Users" and then click the "Add user" button in the top right corner of the Users page.
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin6.png]]
 
 To create a user, you only need a user name and a strong password. Fill in the form, then click "Save" or "Save and add another" as appropriate.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin7.png]]
 
-After you click "Save", the edit page for the new user opens: this is where you can change the user's password, add details on their profile or assign them permissions (see "Manage users" below).
+After you click "Save", the edit page for the new user opens: this is where you can change the user's password, add details on their profile or assign them permissions (see [[User-Guide#managing-users | "Managing users"]] below).
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminNewUserCreated.png]]
 
