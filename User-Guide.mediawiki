@@ -531,11 +531,11 @@ The Administration interface allows administrators to add, remove or update user
 
 ==== Add new location ====
 
-To add a new location to the current system, select the "Location" link on the left-hand side of the Administration interface.
+To add a new location to the current system, select the "Locations" link in the "Corroborator_App" section, on the left-hand side of the Administration interface.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Locations_highlighted.png]]
 
-From the Location screen it is possible to see all currently set up locations for a given Corroborator interface. To add a new location, simply click the "Add location" button.
+From the Locations screen it is possible to see all currently set up locations for a given Corroborator interface. To add a new location, simply click the "Add location" button in the top right corner of the Locations screen.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_Location_Page.png]]
 
@@ -548,7 +548,7 @@ The Location edit screen will appear and the user can enter the details for the 
 
 ==== Add new label/source/crime ====
 
-The process for adding labels, sources and crimes is the same as for adding a new location. However, the details and required fields differ. Begin by selecting the appropriate entity from the admin home page.
+The process for adding labels, sources and crimes is the same as for adding a new location. However, the details and required fields differ. Begin by selecting the appropriate entity from the Corroborator_App section of the Administration home page.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Admin_ui_label.png]]
 
@@ -565,9 +565,9 @@ New entities will be available in the Corroborator interface immediately.
 
 ==== View Incident/Bulletin/Actor Revision History ====
 
-All entities edited within the Corroborator system are tracked by version. All versions are available to review and a given entity can be reverted to a previous revision through the admin interface.
+All entities edited within the Corroborator system are tracked by version. All versions are available to review and a given entity can be reverted to a previous revision through the Administration interface.
 
-To access the history for an entity, select the entity from the admin panel, and on the click the link for the entity in question in the list of all entities.
+To access the history for an entity, select the entity from the Administration panel and then click the link for the entity in question in the list of all entities.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Entity_list_page.png]]
 
@@ -582,11 +582,11 @@ To revert to a previous version of an entity, click on that version and then pre
 
 ==== Retrieve deleted Incident/Bulletin/Actor ====
 
-Entities deleted within the Corroborator system can be recovered by Admin users via that entities list page view in the admin panel.
+Entities deleted within the Corroborator system can be recovered by Administrator users via the entities list page in the Administration panel.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Deleted_entity_button.png]]
 
-From the entities view page, simply click the "Recover deleted entities" button in the top right corner. A list of previously deleted entities will be displayed allowing the user to recover the desired entity.
+From the entities view page, simply click the "Recover deleted entities" button in the top right corner. A list of previously deleted entities will be displayed, allowing the user to recover the desired entity.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Deleted_entity_list.png]]
 
@@ -616,9 +616,9 @@ After you click "Save", the edit page for the new user opens: this is where you 
 
 ==== Deleting users ====
 
-To delete users, edit their details or assign them permissions, access the Users page by clicking on "Users" in the "Authentication and Authorization" section of the Administration interface.
+To delete users, access the Users page by clicking on "Users" in the "Authentication and Authorization" section of the Administration interface.
 
-To delete a user, check the option button next to the relevant user name, then select "Delete selected users" in the "Action" drop-down menu and click the "Go" button". A prompt will ask you for confirmation: click "Yes, I'm sure".
+To delete a user, check the option button next to the relevant user name, then select "Delete selected users" in the "Action" drop-down menu and click the "Go" button". A prompt will ask you for confirmation: click "Yes, I'm sure" to confirm that you want to delete that user.
 
 {|style="margin: 0 auto;"
 |[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin9.png]]
@@ -645,30 +645,30 @@ In this page you can also manage the user's permissions.
 
 You can choose between three pre-set options:
 
-* Active - Designates whether this user should be treated as active. You can choose to unselect this instead of deleting an account.
-* Staff status - Designates whether the user can log into this admin site.
-* Superuser status - Designates that this user has all permissions without explicitly assigning them one by one.
+* '''Active:''' Designates whether this user should be treated as active. You can choose to unselect this instead of deleting an account.
+* '''Staff status:''' Designates whether the user can access the Administration interface.
+* '''Superuser status:''' Assigns all permissions to the selected user without explicitly granting them one by one.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserPermissions1.png]]
 
-In addition, you can assign the user to one or more groups, giving them all the permissions granted to these groups: in the "Groups" section, select the relevant group(s) in the "Available groups" window and click the right arrow to move the relevant group(s) to the "Chosen groups" window.
+In addition, you can include the user in one or more groups, giving them all the permissions granted to these groups (see [[User-Guide#managing-groups | below]]). In the "Groups" section of the "Authentication and Authorization" User edit form, select the relevant group(s) in the "Available groups" window and click the right arrow to move the relevant group(s) to the "Chosen groups" window.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUser_Groups.png]]
 
-You can also select the user's permissions one by one in the "User permissions" form. As with groups, you can select the desired permissions in the "Available user permissions" window and move them to the "Chosen user permissions" box to assign them to the user.
+You can also select the user's permissions one by one in the "User permissions" form. As with groups, you can select the desired permissions in the "Available user permissions" window and move them to the "Chosen user permissions" box through the right arrow to assign them to the user.
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdminUserPermissions2.png]]
 
 When you're satisfied with your user's profile and permissions, click the "Save" button: your changes will come into effect immediately.
 
-In the user edit form you can also see the "Important dates" for that user, including the last time the user logged in and the date when the user was created. In the left bottom corner, you will also find a "Delete" button, as another way of deleting a user.
+In the user edit form you can also see the "Important dates" for that user, including the last time the user logged in and the date when the user was created. In the left bottom corner, you will also find a "Delete" button, as another way of [[User-Guide#deleting-users | deleting a user]].
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/corroboratorAdmin16.png]]
 
 
 ====Managing Groups====
 
-Groups can be a useful feature in Corroborator if you are creating many users and you want a predefined set of permissions you want to grant them. By creating a group and granting it the permissions you need to assign to your batch of users, you can assign your new users to that group and they will automatically get all the permissions of the group.
+Groups can be a useful feature in Corroborator if you are creating many users and need a predefined set of permissions you want to assign to them. By creating a group and granting it the permissions you need to assign to your batch of users, you can include your new users in that group and they will automatically get all the permissions of the group.
 
 To create a new group, you can click the "Add" button next to "Groups" in the "Authentication and Authorization" section of your Administration panel, or you can click on "Groups" in the "Authentication and Authorization" section and then click on the "Add group" button in the top right corner of the Groups management page.
 
