@@ -574,7 +574,7 @@ Fill in the entity details as required, then click "Save" or "Save and add anoth
 New entities will be available in the Corroborator interface immediately.
 
 
-==== View Incident/Bulletin/Actor Revision History ====
+==== View Revision History for Incident/Bulletin/Actor ====
 
 All entities edited within the Corroborator system are tracked by version. All versions are available to review and a given entity can be reverted to a previous revision through the Administration interface.
 
