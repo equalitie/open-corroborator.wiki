@@ -416,9 +416,11 @@ Corroborator's search system incorporates two types of search transparently: sim
 
 [[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Faceted_filter_panel.png]]
 
+[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_facet.png]]
+
 By entering search terms into the search box in the left of the top bar in the Main and Reporting CUI sections, users can quickly search through all entities to return those that most closely match their search. The default behavior of the search is precise matching. This can be adjusted in a number of ways:
 
-[[https://github.com/equalitie/open-corroborator/raw/master/wiki_imgs/Detail_facet.png]]
+
 
 ==== Wildcard search ====
 
